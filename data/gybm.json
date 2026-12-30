@@ -47106,7 +47106,7 @@
        "vi": "terowongan",
        "ko": "터널",
        "pos": "명",
-       "kr_read": "떠로웡안",
+       "kr_read": "뜨로웡안",
        "ex": {
         "vi": "Mobil itu masuk ke terowongan yang panjang.",
         "ko": "그 차는 긴 터널로 들어갔다."
@@ -47696,7 +47696,12 @@
        "vi": "menyalakan",
        "ko": "켜다, 불붙이다",
        "pos": "동",
-       "kr_read": "머냘라깐"
+       "kr_read": "머냘라깐",
+       "ex": {
+        "vi": "Dia menyalakan lampu kamar.",
+        "ko": "그는 방 불을 켰다."
+       },
+       "ex_src": "claude_new"
       },
       {
        "vi": "kemudi otomatis",
@@ -47886,8 +47891,8 @@
        "pos": "명",
        "kr_read": "자무르",
        "ex": {
-        "vi": "Roti ini berjamur.",
-        "ko": "이 빵에는 곰팡이가 폈다."
+        "vi": "Jamur tumbuh di kayu basah.",
+        "ko": "버섯이 젖은 나무에서 자란다."
        },
        "ex_src": "claude_new"
       },
@@ -48180,7 +48185,7 @@
       },
       {
        "vi": "diperhatikan",
-       "ko": "주의되다",
+       "ko": "유의되다, 주목되다",
        "pos": "동",
        "kr_read": "디쁘르하띠깐",
        "ex": {
@@ -48395,12 +48400,12 @@
       },
       {
        "vi": "kolam rendam",
-       "ko": "온천탕, 수영 후 담그는 풀",
+       "ko": "입욕 풀, 담금 욕조",
        "pos": "명",
        "kr_read": "꼴람 른담",
        "ex": {
-        "vi": "Kolam rendam itu airnya dingin.",
-        "ko": "그 입욕 풀은 물이 차갑다."
+        "vi": "Kolam rendam itu airnya hangat.",
+        "ko": "그 입욕 풀은 물이 따뜻하다."
        },
        "ex_src": "claude_new"
       },
@@ -48633,12 +48638,12 @@
       },
       {
        "vi": "puasa",
-       "ko": "금식, 단식",
+       "ko": "금식, 단식(라마단)",
        "pos": "명",
        "kr_read": "뿌아사",
        "ex": {
         "vi": "Bulan puasa dimulai besok.",
-        "ko": "금식 달이 내일 시작된다."
+        "ko": "라마단(금식월)이 내일 시작된다."
        },
        "ex_src": "claude_new"
       },
@@ -48861,7 +48866,7 @@
        "vi": "diseimbangkan",
        "ko": "균형이 맞춰지다",
        "pos": "동",
-       "kr_read": "디세임방깐",
+       "kr_read": "디스임방깐",
        "ex": {
         "vi": "Beban harus diseimbangkan.",
         "ko": "짐은 균형을 맞춰야 한다."
@@ -49214,7 +49219,7 @@
        "vi": "ngangenin",
        "ko": "그리운(구어)",
        "pos": "형",
-       "kr_read": "응앙은인",
+       "kr_read": "응앙으닌",
        "ex": {
         "vi": "Masakan ibu ngangenin.",
         "ko": "엄마 음식이 그립다."
