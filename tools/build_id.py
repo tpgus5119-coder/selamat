@@ -4,14 +4,14 @@
 권 차례 → 같은 낱말은 처음 나온 곳에만. Unit 마다 15개씩 끊어 레슨으로. 쓰기: python3 tools/build_id.py"""
 import json, pathlib, unicodedata as U
 R = pathlib.Path(__file__).resolve().parent.parent
-T = {1: ['Salam|인사', 'Perkenalan Ni Luh|소개', 'Keluargaku|우리 가족', 'Ulang Tahunku|내 생일', 'Liburanku|내 휴가', 'Aktivitas Harianku|하루 일과', 'Hobi Kami|우리 취미', 'Sifat-Sifat Temanku|친구의 성격', 'Arah, Letak, dan Lokasi|방향·위치', 'Pengalaman Meli|멜리의 경험'],
+T = {5: ['Papan Tulis|수업 필기'], 1: ['Salam|인사', 'Perkenalan Ni Luh|소개', 'Keluargaku|우리 가족', 'Ulang Tahunku|내 생일', 'Liburanku|내 휴가', 'Aktivitas Harianku|하루 일과', 'Hobi Kami|우리 취미', 'Sifat-Sifat Temanku|친구의 성격', 'Arah, Letak, dan Lokasi|방향·위치', 'Pengalaman Meli|멜리의 경험'],
      2: ['Alat Musik Kesukaan|좋아하는 악기', 'Pekerjaan Saya|내 직업', 'Pengumuman|안내 방송', 'Belanja di Pasar|시장 쇼핑', 'Makanan Kesukaan|좋아하는 음식', 'Lingkungan Rumahku|우리 동네', 'Olahraga Kesukaanku|좋아하는 운동', 'Naik Transportasi Umum|대중교통', 'Cerita Liburanku|휴가 이야기', 'Obat dan Penyakit|약과 질병'],
      3: ['Ucapan Selamat, Harapan, dan Doa|축하·소망·기도', 'Pelestarian Alam|자연 보전', 'Film Favorit|좋아하는 영화', 'Makanan Sehat|건강 음식', 'Aktivitas Sehari-hari|일상 활동', 'Surat Keluhan|항의 편지', 'Pahlawan Indonesia|인도네시아 영웅', 'Peristiwa Alam|자연 현상', 'Dongeng Favorit|좋아하는 동화', 'Hari Libur|공휴일'],
      4: ['Profesi|직업', 'Surat Pembaca|독자 투고', 'Tempat Bersejarah|역사 유적', 'Media dan Berita|매체와 뉴스', 'Hari Besar Nasional|국가 기념일', 'Pariwisata|관광', 'Kesehatan|건강', 'Cerita Rakyat|민담', 'Lingkungan|환경', 'Tokoh Nasional|국가 인물']}
 N = lambda s: U.normalize('NFC', s).strip()
 seen = set(); units = {}
-for v in (1, 2, 3, 4):
-    for fn in (f'words_v{v}a', f'words_v{v}b', f'fill_v{v}'):
+for v in (1, 2, 3, 4, 5):
+    for fn in ((f'words_v{v}a', f'words_v{v}b', f'fill_v{v}') if v < 5 else ('words_pt',)):
         if not (R / f'data/_src/{fn}.tsv').exists(): continue
         for l in (R / f'data/_src/{fn}.tsv').read_text(encoding='utf-8').splitlines():
             c = l.split('\t')
@@ -31,7 +31,7 @@ for (v, u), ws in sorted(units.items()):
     for i in range(n):
         chunk = ws[i::n] if False else ws[i * len(ws) // n:(i + 1) * len(ws) // n]
         lessons.append({'title': nm + (f' · {i + 1}부' if n > 1 else ''), 'sub': tk, 'words': chunk})
-    CH[f'{v}-{u}'] = {'t': nm, 'ko': tk, 'g': []}
+    if v < 5: CH[f'{v}-{u}'] = {'t': nm, 'ko': tk, 'g': []}
 G = {'note': 'BIPA 1~4권 낱말 (tools/build_id.py)', 'sources': [{'key': 'main', 'label': '메인 교재', 'sub': 'Sahabatku Indonesia BIPA 1~4', 'lessons': lessons}]}
 (R / 'data/gybm.json').write_text(json.dumps(G, ensure_ascii=False, indent=1), encoding='utf-8')
 print('레슨', len(lessons), '낱말', sum(len(l['words']) for l in lessons), '예문', sum(1 for l in lessons for w in l['words'] if w.get('ex')))

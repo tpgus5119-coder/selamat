@@ -3105,7 +3105,16 @@ function studyWordsEntry(scroll) {
           fn: () => { SBOX = 'bsrs'; dive(back); startLearn({ theme: l.title, day: gybmKey('main', li), basic: 1, words: l.words }); } });
       });
       rows.push({ key, title, sub: nodes.length + tr('레슨'), done: nodes.filter(x => x.done).length, all: nodes.length, nodes });
-    }); }
+    });
+    if (src) {      // 수업 필기(Papan Tulis) 낱말
+      const nodes = [];
+      src.lessons.forEach((l, li) => {
+        if (!l.title.startsWith('Papan Tulis')) return;
+        nodes.push({ key: gybmKey('main', li), title: l.title, sub: l.words.length + tr('단어'), num: nodes.length + 1, done: !!bdone()[gybmKey('main', li)],
+          fn: () => { SBOX = 'bsrs'; dive(back); startLearn({ theme: l.title, day: gybmKey('main', li), basic: 1, words: l.words }); } });
+      });
+      if (nodes.length) rows.push({ key: 'pt', title: tr('수업 필기'), sub: nodes.length + tr('레슨'), done: nodes.filter(x => x.done).length, all: nodes.length, nodes });
+    } }
   // 처음엔 다 접혀 있다 — 갈래를 눌러야 그 안이 보인다
   /* 내 단어장 카드는 홈(베트남 기사 위)으로 옮겼다 */
   rows.forEach(r => accRow(b, r, WOPEN === r.key, () => { WOPEN = WOPEN === r.key ? null : r.key; studyWordsEntry(true); }, scroll));

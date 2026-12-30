@@ -38,7 +38,7 @@
        "pos": "수",
        "kr_read": "두아",
        "ex": {
-        "vi": "Kami berdua dua bersaudara.",
+        "vi": "Kami dua bersaudara.",
         "ko": "우리는 두 형제(자매)다."
        },
        "ex_src": "claude_new"
@@ -102,7 +102,7 @@
        "vi": "delapan",
        "ko": "여덟, 8",
        "pos": "수",
-       "kr_read": "드라빤",
+       "kr_read": "들라빤",
        "ex": {
         "vi": "Kelas mulai pukul delapan.",
         "ko": "수업은 8시에 시작한다."
@@ -1396,7 +1396,7 @@
        "kr_read": "사빠",
        "ex": {
         "vi": "Ia sering disapa orang.",
-        "ko": "그는 자주 사람들이 말을 건다."
+        "ko": "그는 자주 사람들에게 인사를 받는다."
        },
        "ex_src": "claude_new"
       },
@@ -1542,7 +1542,7 @@
        "vi": "ungkapan",
        "ko": "표현",
        "pos": "명",
-       "kr_read": "웅깝빤",
+       "kr_read": "웅까빤",
        "ex": {
         "vi": "Ungkapan ini sering dipakai.",
         "ko": "이 표현은 자주 쓰인다."
@@ -1909,7 +1909,7 @@
        "kr_read": "부앗",
        "ex": {
         "vi": "Ini buat kamu.",
-        "ko": "이거 너 줄 거야."
+        "ko": "이건 너를 위한 거야."
        },
        "ex_src": "claude_new"
       },
@@ -2485,7 +2485,7 @@
        "vi": "penyanyi",
        "ko": "가수",
        "pos": "명",
-       "kr_read": "쁜냐니",
+       "kr_read": "쁘냐니",
        "ex": {
         "vi": "Dia penyanyi terkenal.",
         "ko": "그는 유명한 가수다."
@@ -2593,7 +2593,7 @@
        "kr_read": "비아사냐",
        "ex": {
         "vi": "Biasanya saya bangun pagi.",
-        "ko": "보통 나는 일찍 일어난다."
+        "ko": "보통 나는 아침에 일어난다."
        },
        "ex_src": "claude_new"
       },
@@ -3213,10 +3213,10 @@
        "vi": "sebutan",
        "ko": "호칭, 명칭",
        "pos": "명",
-       "kr_read": "스붓딴",
+       "kr_read": "스부딴",
        "ex": {
         "vi": "Apa sebutan untuk ayah ibu?",
-        "ko": "아버지의 부모를 뭐라고 부르죠?"
+        "ko": "아버지와 어머니를 부르는 말은 뭐예요?"
        },
        "ex_src": "claude_new"
       },
@@ -3776,7 +3776,7 @@
        "vi": "peralatan",
        "ko": "도구 일체",
        "pos": "명",
-       "kr_read": "쁘르알랏딴",
+       "kr_read": "쁘르알라딴",
        "ex": {
         "vi": "Peralatan dapur lengkap.",
         "ko": "주방 도구가 다 갖춰져 있다."
@@ -4002,7 +4002,7 @@
        "vi": "catatan",
        "ko": "메모",
        "pos": "명",
-       "kr_read": "짜땃딴",
+       "kr_read": "짜따딴",
        "ex": {
         "vi": "Saya menulis catatan.",
         "ko": "나는 메모를 쓴다."
@@ -4013,7 +4013,7 @@
        "vi": "persiapan",
        "ko": "준비",
        "pos": "명",
-       "kr_read": "쁘르시압빤",
+       "kr_read": "쁘르시아빤",
        "ex": {
         "vi": "Persiapan pesta sudah selesai.",
         "ko": "파티 준비가 끝났다."
@@ -4780,7 +4780,7 @@
        "vi": "jernih",
        "ko": "맑은",
        "pos": "형",
-       "kr_read": "제르니",
+       "kr_read": "즈르니",
        "ex": {
         "vi": "Air sungai itu jernih.",
         "ko": "그 강물은 맑다."
@@ -5352,7 +5352,7 @@
       },
       {
        "vi": "digemari",
-       "ko": "좋아함을 받다",
+       "ko": "사랑받다, 인기 있다",
        "pos": "동",
        "kr_read": "디그마리",
        "ex": {
@@ -5547,7 +5547,7 @@
        "vi": "menambah",
        "ko": "더하다, 늘리다",
        "pos": "동",
-       "kr_read": "믄밤",
+       "kr_read": "므남바",
        "ex": {
         "vi": "Dia menambah gula.",
         "ko": "그는 설탕을 더한다."
@@ -5808,8 +5808,8 @@
        "pos": "동",
        "kr_read": "뜨무",
        "ex": {
-        "vi": "Mereka temu di jalan.",
-        "ko": "그들은 길에서 만났다."
+        "vi": "Kami ada janji temu besok.",
+        "ko": "우리는 내일 만날 약속이 있다."
        },
        "ex_src": "claude_new"
       },
@@ -7472,7 +7472,7 @@
        "vi": "bermain musik",
        "ko": "음악을 연주하다",
        "pos": "구",
-       "kr_read": "브르마인 무직",
+       "kr_read": "브르마인 무식",
        "ex": {
         "vi": "Dia bermain musik di kafe.",
         "ko": "그는 카페에서 연주한다."
@@ -7483,7 +7483,7 @@
        "vi": "musik",
        "ko": "음악",
        "pos": "명",
-       "kr_read": "무직",
+       "kr_read": "무식",
        "ex": {
         "vi": "Musik itu enak didengar.",
         "ko": "그 음악은 듣기 좋다."
@@ -7790,7 +7790,7 @@
       },
       {
        "vi": "opor ayam",
-       "ko": "오포르 아얌",
+       "ko": "오포르 아얌(닭고기 코코넛 조림)",
        "pos": "명",
        "kr_read": "오뽀르 아얌",
        "ex": {
@@ -10401,10 +10401,10 @@
        "vi": "pena",
        "ko": "펜",
        "pos": "명",
-       "kr_read": "뻐나",
+       "kr_read": "쁘나",
        "ex": {
         "vi": "Pena ini hilang.",
-        "ko": "이 펜을 잃어버렸다."
+        "ko": "이 펜이 없어졌다."
        },
        "ex_src": "claude_new"
       },
@@ -11237,7 +11237,7 @@
        "kr_read": "믐쁘르볼레깐",
        "ex": {
         "vi": "Guru memperbolehkan kami pulang.",
-        "ko": "선생님이 우리를 귀가시킨다."
+        "ko": "선생님이 우리가 집에 가도록 허락하신다."
        },
        "ex_src": "claude_new"
       },
@@ -11565,7 +11565,7 @@
        "vi": "berhadapan",
        "ko": "마주 보다",
        "pos": "동",
-       "kr_read": "브르하답빤",
+       "kr_read": "브르하다빤",
        "ex": {
         "vi": "Kami duduk berhadapan.",
         "ko": "우리는 마주 앉는다."
@@ -11719,7 +11719,7 @@
        "vi": "rute",
        "ko": "경로",
        "pos": "명",
-       "kr_read": "루뜨",
+       "kr_read": "루떼",
        "ex": {
         "vi": "Rute itu pendek.",
         "ko": "그 경로는 짧다."
@@ -12050,7 +12050,12 @@
        "vi": "menghapus",
        "ko": "지우다",
        "pos": "동",
-       "kr_read": "믕하뿌스"
+       "kr_read": "믕하뿌스",
+       "ex": {
+        "vi": "Saya menghapus tulisan di papan.",
+        "ko": "나는 칠판의 글씨를 지운다."
+       },
+       "ex_src": "claude_new"
       },
       {
        "vi": "beserta",
@@ -12547,7 +12552,7 @@
        "vi": "seperti apa",
        "ko": "어떤",
        "pos": "구",
-       "kr_read": "스뻐르띠 아빠",
+       "kr_read": "스쁘르띠 아빠",
        "ex": {
         "vi": "Rumahnya seperti apa?",
         "ko": "그 집은 어떤가요?"
@@ -12801,7 +12806,7 @@
        "vi": "indekos",
        "ko": "하숙하다",
        "pos": "동",
-       "kr_read": "인드꼬스",
+       "kr_read": "인데꼬스",
        "ex": {
         "vi": "Dia indekos di dekat kampus.",
         "ko": "그는 학교 근처에서 하숙한다."
@@ -13584,7 +13589,7 @@
        "vi": "pengembangan",
        "ko": "개발, 발전",
        "pos": "명",
-       "kr_read": "쁭믐방안",
+       "kr_read": "쁭음방안",
        "ex": {
         "vi": "Kota ini fokus pada pengembangan wisata.",
         "ko": "이 도시는 관광 개발에 집중한다."
@@ -14145,7 +14150,7 @@
       },
       {
        "vi": "memainkan",
-       "ko": "연주하다, 놀리다",
+       "ko": "연주하다, 가지고 놀다",
        "pos": "동",
        "kr_read": "믐마인깐",
        "ex": {
@@ -14373,7 +14378,7 @@
        "vi": "kebudayaan",
        "ko": "문화",
        "pos": "명",
-       "kr_read": "꺼부다야안",
+       "kr_read": "끄부다야안",
        "ex": {
         "vi": "Kebudayaan Korea sangat menarik.",
         "ko": "한국 문화는 매우 흥미롭다."
@@ -14395,7 +14400,7 @@
        "vi": "modern",
        "ko": "현대의",
        "pos": "형",
-       "kr_read": "모던",
+       "kr_read": "모데른",
        "ex": {
         "vi": "Kota ini sangat modern.",
         "ko": "이 도시는 매우 현대적이다."
@@ -14888,8 +14893,8 @@
        "pos": "동",
        "kr_read": "파실리따시",
        "ex": {
-        "vi": "Sekolah memfasilitasi kegiatan siswa.",
-        "ko": "학교가 학생 활동을 지원해요."
+        "vi": "Tolong fasilitasi kegiatan siswa ini.",
+        "ko": "이 학생 활동을 지원해 주세요."
        },
        "ex_src": "claude_new"
       },
@@ -14991,7 +14996,7 @@
        "vi": "kekhasan",
        "ko": "특색, 특징",
        "pos": "명",
-       "kr_read": "끄카산",
+       "kr_read": "끄하산",
        "ex": {
         "vi": "Kekhasan masakan ini adalah rasa pedasnya.",
         "ko": "이 요리의 특색은 매운맛이에요."
@@ -15101,7 +15106,7 @@
        "vi": "mengelola",
        "ko": "관리하다, 운영하다",
        "pos": "동",
-       "kr_read": "믕엘롤라",
+       "kr_read": "믕을롤라",
        "ex": {
         "vi": "Dia mengelola toko kecil di pasar.",
         "ko": "그는 시장에서 작은 가게를 운영해요."
@@ -15250,7 +15255,7 @@
        "vi": "penyebutan",
        "ko": "발음하기, 부르기",
        "pos": "명",
-       "kr_read": "쁘녜붓딴",
+       "kr_read": "쁘녜부딴",
        "ex": {
         "vi": "Penyebutan kata ini agak sulit.",
         "ko": "이 낱말의 발음은 조금 어려워요."
@@ -15454,7 +15459,7 @@
        "vi": "penelaah",
        "ko": "검토자",
        "pos": "명",
-       "kr_read": "쁘닐라아",
+       "kr_read": "쁘느라아",
        "ex": {
         "vi": "Penelaah buku itu memberi banyak saran.",
         "ko": "그 책의 검토자가 조언을 많이 줬어요."
@@ -15476,7 +15481,7 @@
        "vi": "penyelia",
        "ko": "감독관",
        "pos": "명",
-       "kr_read": "쁘녤리아",
+       "kr_read": "쁘녜리아",
        "ex": {
         "vi": "Penyelia itu memeriksa pekerjaan kami.",
         "ko": "그 감독관이 우리 일을 확인해요."
@@ -15504,7 +15509,7 @@
        "vi": "mewawancarai",
        "ko": "인터뷰하다",
        "pos": "동",
-       "kr_read": "메와완짜라이",
+       "kr_read": "므와완짜라이",
        "ex": {
         "vi": "Wartawan mewawancarai pemain bola.",
         "ko": "기자가 축구 선수를 인터뷰한다."
@@ -15594,7 +15599,7 @@
        "pos": "동",
        "kr_read": "아자르",
        "ex": {
-        "vi": "Ajar saya main gitar.",
+        "vi": "Ajari saya main gitar.",
         "ko": "저에게 기타 치는 법을 가르쳐 주세요."
        },
        "ex_src": "claude_new"
@@ -15636,7 +15641,7 @@
        "vi": "kesan",
        "ko": "인상, 느낌",
        "pos": "명",
-       "kr_read": "께산",
+       "kr_read": "끄산",
        "ex": {
         "vi": "Apa kesan Anda tentang kota ini?",
         "ko": "이 도시에 대한 인상이 어때요?"
@@ -15945,7 +15950,7 @@
        "vi": "kebutuhan",
        "ko": "필요, 필수품",
        "pos": "명",
-       "kr_read": "꾸부뚜한",
+       "kr_read": "끄부뚜한",
        "ex": {
         "vi": "Air adalah kebutuhan utama.",
         "ko": "물은 가장 기본적인 필수품이다."
@@ -16160,7 +16165,7 @@
        "vi": "kesehatan",
        "ko": "건강",
        "pos": "명",
-       "kr_read": "께세핫안",
+       "kr_read": "끄세핫안",
        "ex": {
         "vi": "Kesehatan itu penting.",
         "ko": "건강은 중요하다."
@@ -16745,7 +16750,7 @@
        "vi": "senam",
        "ko": "체조",
        "pos": "명",
-       "kr_read": "세남",
+       "kr_read": "스남",
        "ex": {
         "vi": "Senam pagi baik untuk tubuh.",
         "ko": "아침 체조는 몸에 좋다."
@@ -16789,7 +16794,7 @@
        "vi": "kentungan",
        "ko": "죽통 북(마을 신호용)",
        "pos": "명",
-       "kr_read": "껜뚱안",
+       "kr_read": "끈뚱안",
        "ex": {
         "vi": "Kentungan dipukul untuk memanggil orang.",
         "ko": "껜뚱안은 사람을 부르려고 친다."
@@ -16809,7 +16814,7 @@
       },
       {
        "vi": "dipakai",
-       "ko": "쓰이다, 입히다",
+       "ko": "쓰이다, 입혀지다",
        "pos": "동",
        "kr_read": "디빠까이",
        "ex": {
@@ -17153,7 +17158,7 @@
        "vi": "permanen",
        "ko": "영구적인",
        "pos": "형",
-       "kr_read": "뻐르마넨",
+       "kr_read": "쁘르마넨",
        "ex": {
         "vi": "Jembatan itu permanen.",
         "ko": "그 다리는 영구 구조물이다."
@@ -17600,7 +17605,7 @@
        "vi": "jus",
        "ko": "주스",
        "pos": "명",
-       "kr_read": "쥬스",
+       "kr_read": "주스",
        "ex": {
         "vi": "Jus ini manis.",
         "ko": "이 주스는 달다."
@@ -17727,7 +17732,7 @@
        "vi": "bawang merah",
        "ko": "샬롯, 붉은 양파",
        "pos": "명",
-       "kr_read": "바왕 메라",
+       "kr_read": "바왕 므라",
        "ex": {
         "vi": "Bawang merah itu dipotong.",
         "ko": "붉은 양파를 썰었다."
@@ -18273,7 +18278,7 @@
        "vi": "merilis",
        "ko": "공개하다, 발표하다",
        "pos": "동",
-       "kr_read": "믈리리스",
+       "kr_read": "므릴리스",
        "ex": {
         "vi": "Perusahaan itu merilis lagu baru.",
         "ko": "그 회사는 새 노래를 공개한다."
@@ -18284,7 +18289,7 @@
        "vi": "rilis",
        "ko": "공개, 발표",
        "pos": "명",
-       "kr_read": "리리스",
+       "kr_read": "릴리스",
        "ex": {
         "vi": "Rilis film itu bulan depan.",
         "ko": "그 영화의 개봉은 다음 달이다."
@@ -19001,7 +19006,7 @@
        "vi": "tolak",
        "ko": "거절하다(기본형)",
        "pos": "동",
-       "kr_read": "돌락",
+       "kr_read": "똘락",
        "ex": {
         "vi": "Jangan tolak ajakan teman.",
         "ko": "친구의 권유를 거절하지 마."
@@ -19157,8 +19162,8 @@
        "pos": "명",
        "kr_read": "쁠라꾸",
        "ex": {
-        "vi": "Pelaku cerita itu anak kecil.",
-        "ko": "그 이야기의 주인공은 어린아이다."
+        "vi": "Pelaku kejahatan itu sudah ditangkap.",
+        "ko": "그 범죄 행위자는 이미 체포되었다."
        },
        "ex_src": "claude_new"
       }
@@ -19987,7 +19992,7 @@
       {
        "vi": "secara",
        "ko": "~하게(방식)",
-       "pos": "접",
+       "pos": "부",
        "kr_read": "스짜라",
        "ex": {
         "vi": "Dia berbicara secara jelas.",
@@ -20664,7 +20669,7 @@
        "kr_read": "끈다라안 브르모또르",
        "ex": {
         "vi": "Kendaraan bermotor dilarang masuk.",
-        "ko": "자동 엔진 차량은 진입 금지다."
+        "ko": "자동차·오토바이는 진입 금지다."
        },
        "ex_src": "claude_new"
       },
@@ -21246,7 +21251,7 @@
        "vi": "menyebutkan",
        "ko": "말하다, 열거하다",
        "pos": "동",
-       "kr_read": "므녜붓깐"
+       "kr_read": "므느붓깐"
       },
       {
        "vi": "tuju",
@@ -21318,7 +21323,7 @@
        "vi": "memang",
        "ko": "정말, 과연",
        "pos": "부",
-       "kr_read": "메망",
+       "kr_read": "므망",
        "ex": {
         "vi": "Dia memang pintar.",
         "ko": "그는 정말 똑똑하다."
@@ -22416,7 +22421,7 @@
        "vi": "pengobatan",
        "ko": "치료",
        "pos": "명",
-       "kr_read": "쁭오밧딴",
+       "kr_read": "쁭오바딴",
        "ex": {
         "vi": "Pengobatan itu lama.",
         "ko": "그 치료는 오래 걸린다."
@@ -22471,7 +22476,7 @@
        "vi": "menyembuhkan",
        "ko": "낫게 하다",
        "pos": "동",
-       "kr_read": "믄슴부깐",
+       "kr_read": "므늠부깐",
        "ex": {
         "vi": "Obat itu menyembuhkan sakit.",
         "ko": "그 약은 병을 낫게 한다."
@@ -23164,12 +23169,12 @@
       },
       {
        "vi": "panas badan",
-       "ko": "체열",
+       "ko": "체온, 몸의 열",
        "pos": "명",
        "kr_read": "빠나스 바단",
        "ex": {
         "vi": "Panas badannya tinggi.",
-        "ko": "그의 체열이 높다."
+        "ko": "그의 체온이 높다."
        },
        "ex_src": "claude_new"
       },
@@ -23315,7 +23320,7 @@
        "vi": "menyerap",
        "ko": "흡수하다",
        "pos": "동",
-       "kr_read": "므녜랍",
+       "kr_read": "므느랍",
        "ex": {
         "vi": "Kain ini menyerap air.",
         "ko": "이 천은 물을 흡수한다."
@@ -23392,7 +23397,7 @@
        "vi": "pengobatan tradisional",
        "ko": "전통 치료",
        "pos": "명",
-       "kr_read": "쁭오밧딴 뜨라디시오날",
+       "kr_read": "쁭오바딴 뜨라디시오날",
        "ex": {
         "vi": "Dia ahli pengobatan tradisional.",
         "ko": "그는 전통 치료 전문가다."
@@ -23486,7 +23491,7 @@
        "vi": "nyeri",
        "ko": "쑤시다",
        "pos": "형",
-       "kr_read": "니에리",
+       "kr_read": "느리",
        "ex": {
         "vi": "Otot saya nyeri.",
         "ko": "근육이 쑤신다."
@@ -23580,7 +23585,7 @@
        "vi": "menyembuhkannya",
        "ko": "그것을 낫게 하다",
        "pos": "동",
-       "kr_read": "므늠부깐냐",
+       "kr_read": "므념부깐냐",
        "ex": {
         "vi": "Obat ini bisa menyembuhkannya.",
         "ko": "이 약이 그것을 낫게 할 수 있어요."
@@ -23830,8 +23835,8 @@
        "pos": "동",
        "kr_read": "짜빠이",
        "ex": {
-        "vi": "Sulit capai nilai sempurna.",
-        "ko": "만점을 받기는 어렵다."
+        "vi": "Capai target itu tidak mudah.",
+        "ko": "그 목표를 달성하기는 쉽지 않다."
        },
        "ex_src": "claude_new"
       },
@@ -24148,7 +24153,7 @@
        "vi": "menyerah",
        "ko": "포기하다",
        "pos": "동",
-       "kr_read": "므녀라",
+       "kr_read": "므녜라",
        "ex": {
         "vi": "Jangan menyerah sebelum mencoba.",
         "ko": "해 보기 전에 포기하지 마."
@@ -24490,7 +24495,7 @@
        "vi": "menempuh",
        "ko": "겪다, 거치다",
        "pos": "동",
-       "kr_read": "믄늠뿌",
+       "kr_read": "므넴뿌",
        "ex": {
         "vi": "Dia menempuh jalan panjang.",
         "ko": "그는 먼 길을 걸었다."
@@ -24534,7 +24539,7 @@
        "vi": "berakhiran",
        "ko": "어미가 ~인",
        "pos": "형",
-       "kr_read": "버르아키란",
+       "kr_read": "브르아키란",
        "ex": {
         "vi": "Kata ini berakhiran -an.",
         "ko": "이 낱말은 -an으로 끝난다."
@@ -24545,7 +24550,7 @@
        "vi": "berawalan",
        "ko": "접두사가 붙은",
        "pos": "형",
-       "kr_read": "버르아왈란",
+       "kr_read": "브르아왈란",
        "ex": {
         "vi": "Kata berawalan me- sering muncul.",
         "ko": "me-가 붙은 낱말이 자주 나온다."
@@ -24556,7 +24561,7 @@
        "vi": "berbicaralah",
        "ko": "말하세요",
        "pos": "동",
-       "kr_read": "버르비짜랄라",
+       "kr_read": "브르비짜랄라",
        "ex": {
         "vi": "Berbicaralah dengan pelan.",
         "ko": "천천히 말하세요."
@@ -24567,7 +24572,7 @@
        "vi": "bertanyalah",
        "ko": "물어보세요",
        "pos": "동",
-       "kr_read": "버르따냘라",
+       "kr_read": "브르따냘라",
        "ex": {
         "vi": "Bertanyalah kalau tidak mengerti.",
         "ko": "이해 안 되면 물어보세요."
@@ -24578,7 +24583,7 @@
        "vi": "berturut-turut",
        "ko": "잇달아, 연속으로",
        "pos": "부",
-       "kr_read": "버르뚜룻뚜룻",
+       "kr_read": "브르뚜룻뚜룻",
        "ex": {
         "vi": "Dia menang tiga kali berturut-turut.",
         "ko": "그는 세 번 연속으로 이겼다."
@@ -24592,7 +24597,7 @@
        "kr_read": "디부앗",
        "ex": {
         "vi": "Kue ini dibuat dari tepung beras.",
-        "ko": "이 떡은 쌀가루로 만들어진다."
+        "ko": "이 과자는 쌀가루로 만든다."
        },
        "ex_src": "claude_new"
       }
@@ -24605,7 +24610,7 @@
       {
        "vi": "dimaksud",
        "ko": "의도된, 말하는",
-       "pos": "형",
+       "pos": "동",
        "kr_read": "디막숫",
        "ex": {
         "vi": "Apa yang dimaksud dengan kata ini?",
@@ -24661,7 +24666,7 @@
        "vi": "khidmat",
        "ko": "경건한, 엄숙한",
        "pos": "형",
-       "kr_read": "키드맛",
+       "kr_read": "히드맛",
        "ex": {
         "vi": "Upacara berlangsung dengan khidmat.",
         "ko": "의식이 엄숙하게 진행되었다."
@@ -24983,7 +24988,7 @@
        "pos": "명",
        "kr_read": "끄마라우",
        "ex": {
-        "vi": "Musim kemarau sawah menjadi kering.",
+        "vi": "Saat musim kemarau, sawah menjadi kering.",
         "ko": "건기에는 논이 마른다."
        },
        "ex_src": "claude_new"
@@ -25027,8 +25032,8 @@
        "pos": "동",
        "kr_read": "믕임바우",
        "ex": {
-        "vi": "Pemerintah mengimbau warga di rumah.",
-        "ko": "정부는 주민에게 집에 있기를 권고했다."
+        "vi": "Pemerintah mengimbau warga tetap di rumah.",
+        "ko": "정부는 주민에게 집에 머물라고 권고했다."
        },
        "ex_src": "claude_new"
       },
@@ -25121,8 +25126,8 @@
        "pos": "명",
        "kr_read": "믈루압냐",
        "ex": {
-        "vi": "Meluapnya sungai membuat panik.",
-        "ko": "강이 넘쳐 사람들이 당황했다."
+        "vi": "Meluapnya sungai membuat warga panik.",
+        "ko": "강이 넘쳐 주민들이 당황했다."
        },
        "ex_src": "claude_new"
       },
@@ -25485,8 +25490,8 @@
        "pos": "명",
        "kr_read": "뜨르자디냐",
        "ex": {
-        "vi": "Terjadinya gempa membuat panik.",
-        "ko": "지진 발생이 사람들을 놀라게 했다."
+        "vi": "Terjadinya gempa membuat warga panik.",
+        "ko": "지진 발생이 주민들을 놀라게 했다."
        },
        "ex_src": "claude_new"
       },
@@ -25878,7 +25883,7 @@
       },
       {
        "vi": "partikel",
-       "ko": "조사(문법)",
+       "ko": "불변화사, 입자",
        "pos": "명",
        "kr_read": "빠르띠껠",
        "ex": {
@@ -26200,7 +26205,7 @@
        "vi": "menyaksikan",
        "ko": "지켜보다",
        "pos": "동",
-       "kr_read": "므냑식깐",
+       "kr_read": "므냑시깐",
        "ex": {
         "vi": "Kami menyaksikan pertandingan itu.",
         "ko": "우리는 그 경기를 지켜보았다."
@@ -26382,7 +26387,7 @@
        "vi": "intinya",
        "ko": "핵심은, 요컨대",
        "pos": "부",
-       "kr_read": "인띠니아",
+       "kr_read": "인띠냐",
        "ex": {
         "vi": "Intinya, kita harus berangkat sekarang.",
         "ko": "요컨대 우리는 지금 출발해야 한다."
@@ -26492,7 +26497,7 @@
        "vi": "terekspose",
        "ko": "노출되다",
        "pos": "동",
-       "kr_read": "떠르엑스뽀스",
+       "kr_read": "뜨르엑스뽀스",
        "ex": {
         "vi": "Kulit terekspose sinar matahari.",
         "ko": "피부가 햇빛에 노출된다."
@@ -26630,7 +26635,7 @@
        "vi": "khawatir",
        "ko": "걱정하다",
        "pos": "형",
-       "kr_read": "카와띠르",
+       "kr_read": "하와띠르",
        "ex": {
         "vi": "Ibu khawatir pada anaknya.",
         "ko": "어머니는 아이를 걱정하신다."
@@ -27066,7 +27071,7 @@
        "vi": "sedih",
        "ko": "슬프다",
        "pos": "형",
-       "kr_read": "세디",
+       "kr_read": "스디",
        "ex": {
         "vi": "Saya sedih mendengar berita itu.",
         "ko": "그 소식에 슬프다."
@@ -27441,7 +27446,7 @@
        "vi": "membentuk",
        "ko": "이루다",
        "pos": "동",
-       "kr_read": "믐브뚝",
+       "kr_read": "믐븐뚝",
        "ex": {
         "vi": "Awan membentuk gumpalan putih.",
         "ko": "구름이 하얀 덩어리를 이룬다."
@@ -27899,7 +27904,7 @@
        "vi": "hadapi",
        "ko": "맞서세요, 마주하세요",
        "pos": "동",
-       "kr_read": "하답삐",
+       "kr_read": "하다삐",
        "ex": {
         "vi": "Hadapi masalah itu dengan tenang.",
         "ko": "그 문제를 침착하게 마주하세요."
@@ -27909,7 +27914,7 @@
       {
        "vi": "itulah",
        "ko": "바로 그것이",
-       "pos": "접",
+       "pos": "대",
        "kr_read": "이뚤라",
        "ex": {
         "vi": "Itulah sebabnya saya terlambat.",
@@ -28070,7 +28075,7 @@
        "vi": "mengonsumsi",
        "ko": "섭취하다",
        "pos": "동",
-       "kr_read": "믕오숨시",
+       "kr_read": "믕온숨시",
        "ex": {
         "vi": "Dia mengonsumsi banyak sayur.",
         "ko": "그는 채소를 많이 먹는다."
@@ -28158,7 +28163,7 @@
        "vi": "zink",
        "ko": "아연",
        "pos": "명",
-       "kr_read": "진",
+       "kr_read": "징끄",
        "ex": {
         "vi": "Zink baik untuk daya tahan tubuh.",
         "ko": "아연은 면역력에 좋다."
@@ -28285,7 +28290,7 @@
        "vi": "antioksidan",
        "ko": "항산화제",
        "pos": "명",
-       "kr_read": "안띡시단",
+       "kr_read": "안띠옥시단",
        "ex": {
         "vi": "Teh hijau kaya antioksidan.",
         "ko": "녹차는 항산화제가 많다."
@@ -28478,7 +28483,7 @@
        "vi": "massa",
        "ko": "질량, 대중",
        "pos": "명",
-       "kr_read": "마사",
+       "kr_read": "맛사",
        "ex": {
         "vi": "Massa berkumpul di lapangan.",
         "ko": "군중이 광장에 모였다."
@@ -29267,7 +29272,7 @@
        "vi": "pembentukan",
        "ko": "형성",
        "pos": "명",
-       "kr_read": "쁨브뚜깐",
+       "kr_read": "쁨븐뚜깐",
        "ex": {
         "vi": "Pembentukan tulang butuh kalsium.",
         "ko": "뼈 형성에는 칼슘이 필요하다."
@@ -29491,7 +29496,7 @@
       },
       {
        "vi": "pancingan",
-       "ko": "낚은 것",
+       "ko": "낚시, 낚싯대",
        "pos": "명",
        "kr_read": "빤찡안",
        "ex": {
@@ -29758,7 +29763,7 @@
        "vi": "tersendiri",
        "ko": "독자적인",
        "pos": "형",
-       "kr_read": "뜨르센디리",
+       "kr_read": "뜨르슨디리",
        "ex": {
         "vi": "Setiap anak punya keunikan tersendiri.",
         "ko": "아이마다 고유한 개성이 있다."
@@ -29791,7 +29796,7 @@
        "vi": "berbelok",
        "ko": "방향을 틀다",
        "pos": "동",
-       "kr_read": "브르벨록",
+       "kr_read": "브르블록",
        "ex": {
         "vi": "Mobil berbelok ke kanan.",
         "ko": "차가 오른쪽으로 꺾는다."
@@ -29995,13 +30000,18 @@
        "vi": "timpa",
        "ko": "덮치다",
        "pos": "동",
-       "kr_read": "띰빠"
+       "kr_read": "띰빠",
+       "ex": {
+        "vi": "Pohon tumbang timpa mobil.",
+        "ko": "나무가 쓰러져 차를 덮쳤다."
+       },
+       "ex_src": "claude_new"
       },
       {
        "vi": "terapung",
        "ko": "떠 있는",
        "pos": "형",
-       "kr_read": "뜨라풍",
+       "kr_read": "뜨르아풍",
        "ex": {
         "vi": "Perahu itu terapung di air.",
         "ko": "그 배는 물 위에 떠 있다."
@@ -30517,7 +30527,7 @@
        "kr_read": "람삐란",
        "ex": {
         "vi": "Lihat lampiran surat ini.",
-        "ko": "이 편지의 첨부를 보세요."
+        "ko": "이 편지의 첨부 자료를 보세요."
        },
        "ex_src": "claude_new"
       },
@@ -31113,7 +31123,7 @@
       },
       {
        "vi": "tanyakan",
-       "ko": "~에게 묻다",
+       "ko": "묻다, 물어보다",
        "pos": "동",
        "kr_read": "따냐깐",
        "ex": {
@@ -31273,7 +31283,7 @@
       },
       {
        "vi": "dikagumi",
-       "ko": "감탄받다",
+       "ko": "존경받다, 칭송받다",
        "pos": "동",
        "kr_read": "디까구미",
        "ex": {
@@ -31391,7 +31401,7 @@
        "vi": "menetapkan",
        "ko": "정하다",
        "pos": "동",
-       "kr_read": "므늩빠깐",
+       "kr_read": "므느땁깐",
        "ex": {
         "vi": "Sekolah menetapkan aturan baru.",
         "ko": "학교가 새 규칙을 정한다."
@@ -31606,7 +31616,7 @@
        "vi": "bernilai",
        "ko": "가치 있는",
        "pos": "형",
-       "kr_read": "버르닐라이",
+       "kr_read": "브르닐라이",
        "ex": {
         "vi": "Lukisan itu sangat bernilai.",
         "ko": "그 그림은 매우 가치 있다."
@@ -31617,7 +31627,7 @@
        "vi": "berpindah",
        "ko": "옮기다, 이동하다",
        "pos": "동",
-       "kr_read": "버르핀다",
+       "kr_read": "브르핀다",
        "ex": {
         "vi": "Kami berpindah ke kota lain.",
         "ko": "우리는 다른 도시로 옮겼다."
@@ -31705,7 +31715,7 @@
        "vi": "teladani",
        "ko": "본받으세요",
        "pos": "동",
-       "kr_read": "뗄라다니",
+       "kr_read": "뜰라다니",
        "ex": {
         "vi": "Teladani sikap guru kita.",
         "ko": "우리 선생님의 태도를 본받으세요."
@@ -32155,7 +32165,7 @@
        "kr_read": "자뚜냐",
        "ex": {
         "vi": "Jatuhnya batu itu keras.",
-        "ko": "돌이 떨어지는 소리가 크다."
+        "ko": "돌이 떨어지는 충격이 크다."
        },
        "ex_src": "claude_new"
       },
@@ -32707,12 +32717,12 @@
       },
       {
        "vi": "kecamatan",
-       "ko": "군(행정 구역)",
+       "ko": "구·면 단위 행정 구역",
        "pos": "명",
        "kr_read": "끄짜마딴",
        "ex": {
         "vi": "Kantor kecamatan buka pagi hari.",
-        "ko": "군청은 아침에 연다."
+        "ko": "면사무소는 아침에 연다."
        },
        "ex_src": "claude_new"
       },
@@ -33647,7 +33657,7 @@
        "vi": "mercusuar",
        "ko": "등대",
        "pos": "명",
-       "kr_read": "메르쭈수아르",
+       "kr_read": "므르쭈수아르",
        "ex": {
         "vi": "Mercusuar itu tinggi.",
         "ko": "그 등대는 높다."
@@ -33779,7 +33789,7 @@
        "vi": "menyuguhkan",
        "ko": "선보이다, 대접하다",
        "pos": "동",
-       "kr_read": "므늉구깐",
+       "kr_read": "므뉴구깐",
        "ex": {
         "vi": "Kafe itu menyuguhkan kopi.",
         "ko": "그 카페는 커피를 대접한다."
@@ -33895,7 +33905,7 @@
        "vi": "bergizi",
        "ko": "영양가 있는",
        "pos": "형",
-       "kr_read": "버르기지",
+       "kr_read": "브르기지",
        "ex": {
         "vi": "Sayur adalah makanan bergizi.",
         "ko": "채소는 영양가 있는 음식이다."
@@ -34515,7 +34525,7 @@
        "pos": "명",
        "kr_read": "바깟",
        "ex": {
-        "vi": "Dia berbakat dan punya bakat menyanyi.",
+        "vi": "Dia punya bakat menyanyi.",
         "ko": "그는 노래 재능이 있다."
        },
        "ex_src": "claude_new"
@@ -34684,7 +34694,7 @@
        "vi": "menyelenggarakan",
        "ko": "개최하다",
        "pos": "동",
-       "kr_read": "므녈릉가라깐",
+       "kr_read": "므늘릉가라깐",
        "ex": {
         "vi": "Sekolah menyelenggarakan lomba lari.",
         "ko": "학교가 달리기 대회를 연다."
@@ -35015,7 +35025,7 @@
        "vi": "persen",
        "ko": "퍼센트",
        "pos": "명",
-       "kr_read": "뻐르센",
+       "kr_read": "쁘르센",
        "ex": {
         "vi": "Diskonnya lima puluh persen.",
         "ko": "할인율은 50퍼센트이다."
@@ -35654,7 +35664,7 @@
       {
        "vi": "bagiku",
        "ko": "나에게는",
-       "pos": "부",
+       "pos": "전",
        "kr_read": "바기꾸",
        "ex": {
         "vi": "Bagiku, keluarga adalah yang paling penting.",
@@ -35859,7 +35869,7 @@
        "vi": "menekankan",
        "ko": "강조하다",
        "pos": "동",
-       "kr_read": "므네깐깐",
+       "kr_read": "므느깐깐",
        "ex": {
         "vi": "Guru menekankan pentingnya disiplin.",
         "ko": "선생님은 규율의 중요성을 강조한다."
@@ -35870,7 +35880,7 @@
        "vi": "tekan",
        "ko": "누르다",
        "pos": "동",
-       "kr_read": "떼깐",
+       "kr_read": "뜨깐",
        "ex": {
         "vi": "Tekan tombol ini sekali.",
         "ko": "이 버튼을 한 번 누르세요."
@@ -36609,7 +36619,7 @@
        "vi": "penyelesaian",
        "ko": "해결",
        "pos": "명",
-       "kr_read": "쁘녈르사이안",
+       "kr_read": "쁘늘르사이안",
        "ex": {
         "vi": "Penyelesaian masalah itu cepat.",
         "ko": "그 문제의 해결은 빨랐다."
@@ -37229,8 +37239,8 @@
        "pos": "형",
        "kr_read": "으랏",
        "ex": {
-        "vi": "Pelukan ibu sangat erat.",
-        "ko": "어머니의 포옹은 매우 꼭 안아 주신다."
+        "vi": "Ibu memeluk saya dengan erat.",
+        "ko": "어머니는 나를 꼭 안아 주셨다."
        },
        "ex_src": "claude_new"
       },
@@ -37387,7 +37397,7 @@
        "vi": "menyerahkan",
        "ko": "넘겨주다, 제출하다",
        "pos": "동",
-       "kr_read": "므녜라깐",
+       "kr_read": "므느라깐",
        "ex": {
         "vi": "Siswa menyerahkan tugas ke guru.",
         "ko": "학생이 과제를 선생님께 제출한다."
@@ -37668,7 +37678,7 @@
        "vi": "detak",
        "ko": "박동",
        "pos": "명",
-       "kr_read": "데딱",
+       "kr_read": "드딱",
        "ex": {
         "vi": "Detak jantungnya cepat.",
         "ko": "그의 심장 박동이 빠르다."
@@ -37795,7 +37805,7 @@
        "vi": "hiperbola",
        "ko": "과장법",
        "pos": "명",
-       "kr_read": "히뻐르볼라",
+       "kr_read": "히쁘르볼라",
        "ex": {
         "vi": "Hiperbola melebih-lebihkan keadaan.",
         "ko": "과장법은 상황을 부풀린다."
@@ -37856,7 +37866,7 @@
        "vi": "mencekik",
        "ko": "목을 조르다",
        "pos": "동",
-       "kr_read": "믄쩨끽",
+       "kr_read": "믄쯔끽",
        "ex": {
         "vi": "Dasinya terasa mencekik leher.",
         "ko": "넥타이가 목을 조이는 느낌이다."
@@ -37878,7 +37888,7 @@
        "vi": "menengah",
        "ko": "중간의",
        "pos": "형",
-       "kr_read": "므느응아",
+       "kr_read": "므능아",
        "ex": {
         "vi": "Dia murid sekolah menengah.",
         "ko": "그는 중학생이다."
@@ -38275,7 +38285,7 @@
        "vi": "diolesi",
        "ko": "발라지다",
        "pos": "동",
-       "kr_read": "디올르시",
+       "kr_read": "디올레시",
        "ex": {
         "vi": "Roti itu diolesi selai.",
         "ko": "그 빵에는 잼이 발라져 있다."
@@ -38584,7 +38594,7 @@
        "vi": "mutakhir",
        "ko": "최신의",
        "pos": "형",
-       "kr_read": "무따키르",
+       "kr_read": "무따히르",
        "ex": {
         "vi": "Berita mutakhir disiarkan setiap jam.",
         "ko": "최신 뉴스가 매시간 방송된다."
@@ -39025,7 +39035,7 @@
        "vi": "penghubung",
        "ko": "연결어, 연락책",
        "pos": "명",
-       "kr_read": "쁭훕붕",
+       "kr_read": "쁭후붕",
        "ex": {
         "vi": "Kata \"dan\" adalah penghubung.",
         "ko": "\"dan\"은 연결어이다."
@@ -39077,8 +39087,8 @@
        "pos": "동",
        "kr_read": "므마띠깐",
        "ex": {
-        "vi": "Tolong mematikan lampu sebelum tidur.",
-        "ko": "자기 전에 불을 꺼 주세요."
+        "vi": "Dia mematikan lampu sebelum tidur.",
+        "ko": "그는 자기 전에 불을 끈다."
        },
        "ex_src": "claude_new"
       },
@@ -39439,7 +39449,7 @@
        "vi": "akhlak",
        "ko": "품성, 도덕성",
        "pos": "명",
-       "kr_read": "아클락",
+       "kr_read": "아흘락",
        "ex": {
         "vi": "Akhlak yang baik membawa kebaikan.",
         "ko": "좋은 품성은 선을 가져온다."
@@ -39858,7 +39868,7 @@
        "vi": "kejiwaan",
        "ko": "정신의, 심리적인",
        "pos": "형",
-       "kr_read": "께지와안",
+       "kr_read": "끄지와안",
        "ex": {
         "vi": "Kesehatan kejiwaan sama pentingnya dengan fisik.",
         "ko": "정신 건강은 신체 건강만큼 중요하다."
@@ -39941,7 +39951,7 @@
        "vi": "menyetujui",
        "ko": "동의하다",
        "pos": "동",
-       "kr_read": "므녀뚜주이",
+       "kr_read": "므녜뚜주이",
        "ex": {
         "vi": "Semua orang menyetujui usul itu.",
         "ko": "모두가 그 제안에 동의했다."
@@ -40250,7 +40260,7 @@
        "vi": "mesti",
        "ko": "반드시 ~해야 한다",
        "pos": "동",
-       "kr_read": "메스띠",
+       "kr_read": "므스띠",
        "ex": {
         "vi": "Kamu mesti istirahat.",
         "ko": "너는 반드시 쉬어야 한다."
@@ -40371,7 +40381,7 @@
        "vi": "dikhawatirkan",
        "ko": "걱정되다",
        "pos": "동",
-       "kr_read": "디카와띠르깐",
+       "kr_read": "디하와띠르깐",
        "ex": {
         "vi": "Cuaca buruk dikhawatirkan terus berlanjut.",
         "ko": "악천후가 계속될까 걱정된다."
@@ -40614,7 +40624,7 @@
        "vi": "menyanyi",
        "ko": "노래하다",
        "pos": "동",
-       "kr_read": "므냔이",
+       "kr_read": "므냐니",
        "ex": {
         "vi": "Dia menyanyi di kamar mandi.",
         "ko": "그는 욕실에서 노래한다."
@@ -40658,7 +40668,7 @@
        "vi": "menyambut",
        "ko": "맞이하다",
        "pos": "동",
-       "kr_read": "믄삼붓",
+       "kr_read": "므냠붓",
        "ex": {
         "vi": "Warga menyambut tamu dengan senyum.",
         "ko": "주민들이 미소로 손님을 맞이한다."
@@ -40909,12 +40919,12 @@
        "ex_src": "claude_new"
       },
       {
-       "vi": "mentertawakan",
+       "vi": "menertawakan",
        "ko": "비웃다",
        "pos": "동",
-       "kr_read": "믄뜨르따와깐",
+       "kr_read": "므느르따와깐",
        "ex": {
-        "vi": "Jangan mentertawakan teman yang jatuh.",
+        "vi": "Jangan menertawakan teman yang jatuh.",
         "ko": "넘어진 친구를 비웃지 마라."
        },
        "ex_src": "claude_new"
@@ -41022,7 +41032,7 @@
        "vi": "menyiram",
        "ko": "물을 주다",
        "pos": "동",
-       "kr_read": "므녜이람",
+       "kr_read": "므니람",
        "ex": {
         "vi": "Saya menyiram bunga setiap sore.",
         "ko": "나는 매일 저녁 꽃에 물을 준다."
@@ -41053,7 +41063,7 @@
       },
       {
        "vi": "ringan tangan",
-       "ko": "손이 빠른, 잘 도와주는",
+       "ko": "잘 도와주는, 손버릇이 나쁜",
        "pos": "구",
        "kr_read": "링안 땅안",
        "ex": {
@@ -41215,7 +41225,7 @@
        "vi": "mengukuhkan",
        "ko": "공고히 하다",
        "pos": "동",
-       "kr_read": "믕우꾸슈깐",
+       "kr_read": "믕우꾸흐깐",
        "ex": {
         "vi": "Kegiatan ini mengukuhkan persahabatan kami.",
         "ko": "이 활동은 우리의 우정을 굳건히 한다."
@@ -41254,7 +41264,7 @@
        "vi": "meninggal",
        "ko": "사망하다",
        "pos": "동",
-       "kr_read": "믄잉갈",
+       "kr_read": "므닝갈",
        "ex": {
         "vi": "Neneknya meninggal bulan lalu.",
         "ko": "그의 할머니는 지난달 돌아가셨다."
@@ -41888,7 +41898,7 @@
        "vi": "menceburkan diri",
        "ko": "물에 뛰어들다",
        "pos": "구",
-       "kr_read": "믄쩌부르깐 디리",
+       "kr_read": "믄쯔부르깐 디리",
        "ex": {
         "vi": "Anak itu menceburkan diri ke kolam.",
         "ko": "그 아이가 연못에 뛰어든다."
@@ -42175,7 +42185,7 @@
        "vi": "meningkatkan",
        "ko": "높이다, 향상시키다",
        "pos": "동",
-       "kr_read": "믕잉깟깐",
+       "kr_read": "므닝깟깐",
        "ex": {
         "vi": "Latihan setiap hari meningkatkan kemampuan.",
         "ko": "매일의 연습이 능력을 높인다."
@@ -42914,7 +42924,7 @@
        "vi": "jazz",
        "ko": "재즈",
        "pos": "명",
-       "kr_read": "잭",
+       "kr_read": "재즈",
        "ex": {
         "vi": "Ayah suka mendengarkan musik jazz.",
         "ko": "아버지는 재즈 음악 듣기를 좋아하신다."
@@ -43659,7 +43669,7 @@
        "vi": "bubukan",
        "ko": "가루",
        "pos": "명",
-       "kr_read": "부북깐",
+       "kr_read": "부부깐",
        "ex": {
         "vi": "Obat bubukan dilarutkan dalam air.",
         "ko": "가루약은 물에 녹인다."
@@ -44078,7 +44088,7 @@
        "vi": "pimpinan",
        "ko": "지도자",
        "pos": "명",
-       "kr_read": "삼삔안",
+       "kr_read": "삠삐난",
        "ex": {
         "vi": "Pimpinan perusahaan hadir di rapat.",
         "ko": "회사 대표가 회의에 참석한다."
@@ -44089,7 +44099,7 @@
        "vi": "memimpin",
        "ko": "이끌다",
        "pos": "동",
-       "kr_read": "믐임삔",
+       "kr_read": "므밈삔",
        "ex": {
         "vi": "Ketua kelas memimpin doa.",
         "ko": "반장이 기도를 이끈다."
@@ -44332,7 +44342,7 @@
        "vi": "meninggalkan",
        "ko": "떠나다",
        "pos": "동",
-       "kr_read": "믄잉갈깐",
+       "kr_read": "므닝갈깐",
        "ex": {
         "vi": "Dia meninggalkan rumah pagi-pagi.",
         "ko": "그는 이른 아침에 집을 떠난다."
@@ -44354,7 +44364,7 @@
        "vi": "tersenyum",
        "ko": "미소 짓다",
        "pos": "동",
-       "kr_read": "뜨르스뉴",
+       "kr_read": "뜨르스늄",
        "ex": {
         "vi": "Ibu tersenyum melihat anaknya.",
         "ko": "어머니가 아이를 보고 미소 짓는다."
@@ -44470,7 +44480,7 @@
        "vi": "memaki",
        "ko": "욕하다",
        "pos": "동",
-       "kr_read": "믐마끼",
+       "kr_read": "므마끼",
        "ex": {
         "vi": "Jangan memaki orang lain.",
         "ko": "다른 사람에게 욕하지 마라."
@@ -44630,7 +44640,7 @@
        "vi": "personifikasi",
        "ko": "의인법",
        "pos": "명",
-       "kr_read": "뻐르소니피까시",
+       "kr_read": "뻬르소니피까시",
        "ex": {
         "vi": "Personifikasi memberi sifat manusia pada benda.",
         "ko": "의인법은 사물에 사람의 성질을 준다."
@@ -44932,7 +44942,7 @@
       {
        "vi": "kepadanya",
        "ko": "그에게",
-       "pos": "부",
+       "pos": "전",
        "kr_read": "끄빠다냐",
        "ex": {
         "vi": "Saya memberikan hadiah kepadanya.",
@@ -44972,7 +44982,7 @@
        "vi": "rambutku",
        "ko": "내 머리카락",
        "pos": "명",
-       "kr_read": "람부뚜꾸",
+       "kr_read": "람붓꾸",
        "ex": {
         "vi": "Rambutku sudah mulai panjang.",
         "ko": "내 머리카락이 길어지기 시작했다."
@@ -45893,7 +45903,7 @@
        "vi": "transferatif",
        "ko": "수여의",
        "pos": "형",
-       "kr_read": "뜨란스프라띠프",
+       "kr_read": "뜨란스페라띠프",
        "ex": {
         "vi": "Verba transferatif memiliki penerima.",
         "ko": "수여 동사에는 받는 사람이 있다."
@@ -46158,7 +46168,7 @@
        "vi": "berabad-abad",
        "ko": "수백 년 동안",
        "pos": "부",
-       "kr_read": "브르아바드아밧",
+       "kr_read": "브르아밧아밧",
        "ex": {
         "vi": "Tradisi ini hidup berabad-abad.",
         "ko": "이 전통은 수백 년 동안 이어졌다."
@@ -46180,7 +46190,7 @@
        "vi": "gagah berani",
        "ko": "용맹한",
        "pos": "형",
-       "kr_read": "가학 브라니",
+       "kr_read": "가가 브라니",
        "ex": {
         "vi": "Prajurit itu gagah berani.",
         "ko": "그 병사는 용맹하다."
@@ -46191,7 +46201,7 @@
        "vi": "gagah",
        "ko": "늠름한",
        "pos": "형",
-       "kr_read": "가학",
+       "kr_read": "가가",
        "ex": {
         "vi": "Dia tampak gagah dengan seragam itu.",
         "ko": "그는 그 제복을 입으니 늠름해 보인다."
@@ -46296,7 +46306,7 @@
        "vi": "mengingatkan",
        "ko": "상기시키다",
        "pos": "동",
-       "kr_read": "믕잉아뜨깐",
+       "kr_read": "믕잉앗깐",
        "ex": {
         "vi": "Lagu itu mengingatkan saya pada ayah.",
         "ko": "그 노래는 나에게 아버지를 떠올리게 한다."
@@ -46456,7 +46466,7 @@
        "vi": "pencipta",
        "ko": "창조주, 만든 사람",
        "pos": "명",
-       "kr_read": "쁜찌쁘따",
+       "kr_read": "쁜찝따",
        "ex": {
         "vi": "Pencipta lagu itu sudah tua.",
         "ko": "그 노래의 작곡가는 이미 늙었다."
@@ -46588,7 +46598,7 @@
        "vi": "spesialisasi",
        "ko": "전공",
        "pos": "명",
-       "kr_read": "스뻐시알리사시",
+       "kr_read": "스뻬시알리사시",
        "ex": {
         "vi": "Spesialisasi saya bahasa asing.",
         "ko": "내 전공은 외국어다."
@@ -46831,7 +46841,7 @@
        "vi": "memerdekakan",
        "ko": "해방시키다",
        "pos": "동",
-       "kr_read": "믐므르데까깐",
+       "kr_read": "므므르데까깐",
        "ex": {
         "vi": "Mereka berjuang memerdekakan bangsa.",
         "ko": "그들은 민족을 해방하려고 싸웠다."
@@ -46925,7 +46935,7 @@
        "vi": "pahlawan nasional",
        "ko": "국가 영웅",
        "pos": "명",
-       "kr_read": "빠홀라완 나시오날",
+       "kr_read": "빠흘라완 나시오날",
        "ex": {
         "vi": "Dia diberi gelar pahlawan nasional.",
         "ko": "그는 국가 영웅 칭호를 받았다."
@@ -47083,6 +47093,2208 @@
        "ex": {
         "vi": "Mereka bekerja demi kemanusiaan.",
         "ko": "그들은 인류애를 위해 일한다."
+       },
+       "ex_src": "claude_new"
+      }
+     ]
+    },
+    {
+     "title": "Papan Tulis · 1부",
+     "sub": "수업 필기",
+     "words": [
+      {
+       "vi": "terowongan",
+       "ko": "터널",
+       "pos": "명",
+       "kr_read": "떠로웡안",
+       "ex": {
+        "vi": "Mobil itu masuk ke terowongan yang panjang.",
+        "ko": "그 차는 긴 터널로 들어갔다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "jalan raya",
+       "ko": "큰길, 간선도로",
+       "pos": "명",
+       "kr_read": "잘란 라야",
+       "ex": {
+        "vi": "Jangan bermain di jalan raya.",
+        "ko": "큰길에서 놀지 마라."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "jalan tol",
+       "ko": "고속도로(유료)",
+       "pos": "명",
+       "kr_read": "잘란 똘",
+       "ex": {
+        "vi": "Kami lewat jalan tol ke Bandung.",
+        "ko": "우리는 고속도로로 반둥에 갔다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "jalur",
+       "ko": "차선, 선로, 노선",
+       "pos": "명",
+       "kr_read": "잘루르",
+       "ex": {
+        "vi": "Kereta ini lewat jalur kedua.",
+        "ko": "이 기차는 2번 선로로 간다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "lajur",
+       "ko": "차선",
+       "pos": "명",
+       "kr_read": "라주르",
+       "ex": {
+        "vi": "Gunakan lajur kanan untuk mendahului.",
+        "ko": "추월할 때는 오른쪽 차선을 쓰세요."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "ganti lajur",
+       "ko": "차선을 바꾸다",
+       "pos": "동",
+       "kr_read": "간띠 라주르",
+       "ex": {
+        "vi": "Dia ganti lajur tanpa lampu sein.",
+        "ko": "그는 깜빡이 없이 차선을 바꿨다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "angkot",
+       "ko": "앙꼿(소형 합승버스)",
+       "pos": "명",
+       "kr_read": "앙꼿",
+       "ex": {
+        "vi": "Saya naik angkot ke pasar.",
+        "ko": "나는 앙꼿을 타고 시장에 간다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "genap",
+       "ko": "짝수의",
+       "pos": "형",
+       "kr_read": "그납",
+       "ex": {
+        "vi": "Delapan adalah bilangan genap.",
+        "ko": "8은 짝수다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "ganjil",
+       "ko": "홀수의, 이상한",
+       "pos": "형",
+       "kr_read": "간질",
+       "ex": {
+        "vi": "Lima adalah bilangan ganjil.",
+        "ko": "5는 홀수다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "memerlukan waktu",
+       "ko": "시간이 걸리다",
+       "pos": "동",
+       "kr_read": "머므를루깐 왁뚜",
+       "ex": {
+        "vi": "Perjalanan ini memerlukan waktu dua jam.",
+        "ko": "이 여행은 두 시간이 걸린다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "memakan waktu",
+       "ko": "시간이 걸리다",
+       "pos": "동",
+       "kr_read": "머마깐 왁뚜",
+       "ex": {
+        "vi": "Pekerjaan itu memakan waktu lama.",
+        "ko": "그 일은 시간이 오래 걸린다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "menghabiskan waktu",
+       "ko": "시간을 보내다",
+       "pos": "동",
+       "kr_read": "멍하비스깐 왁뚜",
+       "ex": {
+        "vi": "Dia menghabiskan waktu dengan membaca.",
+        "ko": "그는 책을 읽으며 시간을 보낸다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "nakal",
+       "ko": "장난이 심한, 말 안 듣는",
+       "pos": "형",
+       "kr_read": "나깔",
+       "ex": {
+        "vi": "Anak itu agak nakal.",
+        "ko": "그 아이는 좀 말썽꾸러기다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "gojek",
+       "ko": "고젝(오토바이 택시 서비스)",
+       "pos": "명",
+       "kr_read": "고젝",
+       "ex": {
+        "vi": "Saya pesan gojek lewat aplikasi.",
+        "ko": "나는 앱으로 고젝을 불렀다."
+       },
+       "ex_src": "claude_new"
+      }
+     ]
+    },
+    {
+     "title": "Papan Tulis · 2부",
+     "sub": "수업 필기",
+     "words": [
+      {
+       "vi": "dua-duanya",
+       "ko": "둘 다",
+       "pos": "대",
+       "kr_read": "두아두아냐",
+       "ex": {
+        "vi": "Dua-duanya suka kopi.",
+        "ko": "둘 다 커피를 좋아한다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "barang bawaan",
+       "ko": "소지품, 휴대 짐",
+       "pos": "명",
+       "kr_read": "바랑 바와안",
+       "ex": {
+        "vi": "Barang bawaan Anda akan diperiksa.",
+        "ko": "소지품을 검사합니다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "cek",
+       "ko": "확인하다",
+       "pos": "동",
+       "kr_read": "쩩",
+       "ex": {
+        "vi": "Tolong cek jadwal kereta.",
+        "ko": "기차 시간표를 확인해 주세요."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "tap kartu",
+       "ko": "카드를 태그하다",
+       "pos": "동",
+       "kr_read": "땝 까르뚜",
+       "ex": {
+        "vi": "Tap kartu di gerbang masuk.",
+        "ko": "입구 게이트에 카드를 태그하세요."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "lisensi",
+       "ko": "라이선스, 면허",
+       "pos": "명",
+       "kr_read": "리센시",
+       "ex": {
+        "vi": "Perusahaan ini punya lisensi resmi.",
+        "ko": "이 회사는 정식 라이선스가 있다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "menyetir",
+       "ko": "운전하다",
+       "pos": "동",
+       "kr_read": "머녀띠르",
+       "ex": {
+        "vi": "Ayah sedang menyetir mobil.",
+        "ko": "아버지가 차를 운전하고 계신다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "mengungsi",
+       "ko": "피난하다",
+       "pos": "동",
+       "kr_read": "멍웅시",
+       "ex": {
+        "vi": "Warga mengungsi karena banjir.",
+        "ko": "주민들은 홍수 때문에 피난했다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "pengungsi",
+       "ko": "피난민, 난민",
+       "pos": "명",
+       "kr_read": "쁭웅시",
+       "ex": {
+        "vi": "Para pengungsi tinggal di tenda.",
+        "ko": "피난민들은 텐트에서 지낸다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "pengungsian",
+       "ko": "피난처",
+       "pos": "명",
+       "kr_read": "쁭웅시안",
+       "ex": {
+        "vi": "Pengungsian itu penuh sesak.",
+        "ko": "그 피난처는 사람으로 가득하다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "gembok",
+       "ko": "자물쇠",
+       "pos": "명",
+       "kr_read": "검복",
+       "ex": {
+        "vi": "Pintu pagar dikunci dengan gembok.",
+        "ko": "대문은 자물쇠로 잠겨 있다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "kurang mampu",
+       "ko": "형편이 어려운",
+       "pos": "형",
+       "kr_read": "꾸랑 맘뿌",
+       "ex": {
+        "vi": "Bantuan ini untuk keluarga kurang mampu.",
+        "ko": "이 지원은 형편이 어려운 가족을 위한 것이다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "miskin",
+       "ko": "가난한",
+       "pos": "형",
+       "kr_read": "미스낀",
+       "ex": {
+        "vi": "Dulu keluarganya miskin.",
+        "ko": "예전에 그의 가족은 가난했다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "orang kaya",
+       "ko": "부자",
+       "pos": "명",
+       "kr_read": "오랑 까야",
+       "ex": {
+        "vi": "Orang kaya itu punya tiga rumah.",
+        "ko": "그 부자는 집이 세 채 있다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "memaafkan",
+       "ko": "용서하다",
+       "pos": "동",
+       "kr_read": "머마아프깐",
+       "ex": {
+        "vi": "Saya sudah memaafkan dia.",
+        "ko": "나는 그를 이미 용서했다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "uang pribadi",
+       "ko": "개인 돈",
+       "pos": "명",
+       "kr_read": "우앙 쁘리바디",
+       "ex": {
+        "vi": "Ini uang pribadi, bukan uang kantor.",
+        "ko": "이건 회사 돈이 아니라 내 개인 돈이다."
+       },
+       "ex_src": "claude_new"
+      }
+     ]
+    },
+    {
+     "title": "Papan Tulis · 3부",
+     "sub": "수업 필기",
+     "words": [
+      {
+       "vi": "nggak apa-apa",
+       "ko": "괜찮다",
+       "pos": "표현",
+       "kr_read": "응각 아빠아빠",
+       "ex": {
+        "vi": "Nggak apa-apa, saya tidak marah.",
+        "ko": "괜찮아, 화 안 났어."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "gpp",
+       "ko": "괜찮아(준말)",
+       "pos": "표현",
+       "kr_read": "게뻬뻬",
+       "ex": {
+        "vi": "Gpp, besok saja.",
+        "ko": "괜찮아, 내일 해도 돼."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "udah",
+       "ko": "이미, 벌써(구어)",
+       "pos": "부",
+       "kr_read": "우다",
+       "ex": {
+        "vi": "Udah makan belum?",
+        "ko": "밥 먹었어?"
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "berangin",
+       "ko": "바람 부는",
+       "pos": "형",
+       "kr_read": "브랑인",
+       "ex": {
+        "vi": "Hari ini cuaca berangin.",
+        "ko": "오늘은 바람이 분다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "helm",
+       "ko": "헬멧",
+       "pos": "명",
+       "kr_read": "헬름",
+       "ex": {
+        "vi": "Pakai helm saat naik motor.",
+        "ko": "오토바이를 탈 때 헬멧을 써라."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "hening",
+       "ko": "고요한",
+       "pos": "형",
+       "kr_read": "흐닝",
+       "ex": {
+        "vi": "Suasana kelas sangat hening.",
+        "ko": "교실 분위기가 아주 고요하다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "gaya hidup",
+       "ko": "생활 방식",
+       "pos": "명",
+       "kr_read": "가야 히둡",
+       "ex": {
+        "vi": "Gaya hidupnya sangat sehat.",
+        "ko": "그의 생활 방식은 아주 건강하다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "sentuh",
+       "ko": "만지다, 건드리다",
+       "pos": "동",
+       "kr_read": "슨뚜",
+       "ex": {
+        "vi": "Jangan sentuh api itu.",
+        "ko": "그 불을 만지지 마라."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "musim kemarau",
+       "ko": "건기",
+       "pos": "명",
+       "kr_read": "무심 끄마라우",
+       "ex": {
+        "vi": "Musim kemarau biasanya panas dan kering.",
+        "ko": "건기에는 보통 덥고 건조하다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "kebanyakan",
+       "ko": "대부분, 너무 많음",
+       "pos": "명",
+       "kr_read": "끄바냑깐",
+       "ex": {
+        "vi": "Kebanyakan orang naik motor ke kantor.",
+        "ko": "대부분의 사람이 오토바이로 출근한다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "lambat",
+       "ko": "느린",
+       "pos": "형",
+       "kr_read": "람밧",
+       "ex": {
+        "vi": "Internet di sini lambat.",
+        "ko": "여기 인터넷은 느리다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "asuransi",
+       "ko": "보험",
+       "pos": "명",
+       "kr_read": "아수란시",
+       "ex": {
+        "vi": "Saya punya asuransi kesehatan.",
+        "ko": "나는 건강보험이 있다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "pajak",
+       "ko": "세금",
+       "pos": "명",
+       "kr_read": "파작",
+       "ex": {
+        "vi": "Pajak mobil naik tahun ini.",
+        "ko": "자동차 세금이 올해 올랐다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "penyeberangan",
+       "ko": "횡단보도, 건널목",
+       "pos": "명",
+       "kr_read": "쁘녀브랑안",
+       "ex": {
+        "vi": "Menyeberanglah di penyeberangan.",
+        "ko": "횡단보도로 건너세요."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "jalur kereta",
+       "ko": "철로",
+       "pos": "명",
+       "kr_read": "잘루르 끄레따",
+       "ex": {
+        "vi": "Jangan main di jalur kereta.",
+        "ko": "철로에서 놀지 마라."
+       },
+       "ex_src": "claude_new"
+      }
+     ]
+    },
+    {
+     "title": "Papan Tulis · 4부",
+     "sub": "수업 필기",
+     "words": [
+      {
+       "vi": "tidak adil",
+       "ko": "불공평한",
+       "pos": "형",
+       "kr_read": "띠닥 아딜",
+       "ex": {
+        "vi": "Keputusan itu tidak adil.",
+        "ko": "그 결정은 불공평하다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "menemui",
+       "ko": "~를 찾아가 만나다",
+       "pos": "동",
+       "kr_read": "머느무이",
+       "ex": {
+        "vi": "Saya menemui guru di kantornya.",
+        "ko": "나는 선생님 사무실로 찾아가 뵈었다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "siklus",
+       "ko": "주기, 순환",
+       "pos": "명",
+       "kr_read": "시끌루스",
+       "ex": {
+        "vi": "Siklus air terjadi setiap hari.",
+        "ko": "물의 순환은 매일 일어난다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "terbiasa",
+       "ko": "익숙한",
+       "pos": "형",
+       "kr_read": "뜨르비아사",
+       "ex": {
+        "vi": "Saya sudah terbiasa bangun pagi.",
+        "ko": "나는 일찍 일어나는 데 익숙하다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "mesin",
+       "ko": "기계, 엔진",
+       "pos": "명",
+       "kr_read": "므신",
+       "ex": {
+        "vi": "Mesin mobil ini sangat halus.",
+        "ko": "이 차의 엔진은 아주 부드럽다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "orang asing",
+       "ko": "외국인, 낯선 사람",
+       "pos": "명",
+       "kr_read": "오랑 아싱",
+       "ex": {
+        "vi": "Banyak orang asing di sini.",
+        "ko": "여기엔 외국인이 많다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "bosan",
+       "ko": "지루한, 싫증난",
+       "pos": "형",
+       "kr_read": "보산",
+       "ex": {
+        "vi": "Saya bosan menunggu.",
+        "ko": "기다리는 게 지루하다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "jam macet",
+       "ko": "교통 혼잡 시간",
+       "pos": "명",
+       "kr_read": "잠 마쩻",
+       "ex": {
+        "vi": "Jam macet dimulai pukul tujuh.",
+        "ko": "혼잡 시간은 7시에 시작된다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "menyalakan",
+       "ko": "켜다, 불붙이다",
+       "pos": "동",
+       "kr_read": "머냘라깐"
+      },
+      {
+       "vi": "kemudi otomatis",
+       "ko": "자율 조향",
+       "pos": "명",
+       "kr_read": "끄무디 오또마띠스",
+       "ex": {
+        "vi": "Mobil ini punya kemudi otomatis.",
+        "ko": "이 차에는 자율 조향 장치가 있다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "memprediksi",
+       "ko": "예측하다",
+       "pos": "동",
+       "kr_read": "멈쁘레딕시",
+       "ex": {
+        "vi": "Ahli itu memprediksi cuaca besok.",
+        "ko": "전문가가 내일 날씨를 예측한다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "menyalahkan",
+       "ko": "탓하다, 비난하다",
+       "pos": "동",
+       "kr_read": "머냘라흐깐",
+       "ex": {
+        "vi": "Jangan menyalahkan orang lain.",
+        "ko": "남을 탓하지 마라."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "pas",
+       "ko": "딱 맞는",
+       "pos": "형",
+       "kr_read": "빠스",
+       "ex": {
+        "vi": "Baju ini pas di badan saya.",
+        "ko": "이 옷은 내 몸에 딱 맞는다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "bjir",
+       "ko": "헐, 대박(속어)",
+       "pos": "감",
+       "kr_read": "비지르",
+       "ex": {
+        "vi": "Bjir, mahal banget!",
+        "ko": "헐, 엄청 비싸!"
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "membukakan",
+       "ko": "~을 위해 열어 주다",
+       "pos": "동",
+       "kr_read": "멤부까깐",
+       "ex": {
+        "vi": "Dia membukakan pintu untuk saya.",
+        "ko": "그는 나를 위해 문을 열어 주었다."
+       },
+       "ex_src": "claude_new"
+      }
+     ]
+    },
+    {
+     "title": "Papan Tulis · 5부",
+     "sub": "수업 필기",
+     "words": [
+      {
+       "vi": "memasuki",
+       "ko": "~에 들어가다",
+       "pos": "동",
+       "kr_read": "멈마수끼",
+       "ex": {
+        "vi": "Kami memasuki ruangan itu.",
+        "ko": "우리는 그 방에 들어갔다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "memanggili",
+       "ko": "여러 번 부르다",
+       "pos": "동",
+       "kr_read": "멈망길리",
+       "ex": {
+        "vi": "Dia memanggili temannya berulang kali.",
+        "ko": "그는 친구를 여러 번 불렀다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "membawakan",
+       "ko": "~을 위해 가져다 주다",
+       "pos": "동",
+       "kr_read": "멤바와깐",
+       "ex": {
+        "vi": "Dia membawakan tas saya.",
+        "ko": "그는 내 가방을 들어 주었다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "mengambilkan",
+       "ko": "~을 위해 가져다 주다",
+       "pos": "동",
+       "kr_read": "멍암빌깐",
+       "ex": {
+        "vi": "Kakak mengambilkan adik air minum.",
+        "ko": "언니(오빠)가 동생에게 마실 물을 가져다 주었다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "gugup",
+       "ko": "긴장한",
+       "pos": "형",
+       "kr_read": "구굽",
+       "ex": {
+        "vi": "Saya gugup sebelum ujian.",
+        "ko": "나는 시험 전에 긴장된다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "pergelangan kaki",
+       "ko": "발목",
+       "pos": "명",
+       "kr_read": "쁘르글랑안 까끼",
+       "ex": {
+        "vi": "Pergelangan kaki saya sakit.",
+        "ko": "발목이 아프다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "mengantuk",
+       "ko": "졸린",
+       "pos": "형",
+       "kr_read": "멍안뚝",
+       "ex": {
+        "vi": "Saya mengantuk sekali.",
+        "ko": "나는 너무 졸린다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "kantuk",
+       "ko": "졸음",
+       "pos": "명",
+       "kr_read": "깐뚝",
+       "ex": {
+        "vi": "Rasa kantuk datang setelah makan.",
+        "ko": "밥 먹고 나면 졸음이 온다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "pingsan",
+       "ko": "기절하다",
+       "pos": "동",
+       "kr_read": "삥산",
+       "ex": {
+        "vi": "Dia pingsan karena kepanasan.",
+        "ko": "그는 더위로 기절했다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "paksa",
+       "ko": "강요하다",
+       "pos": "동",
+       "kr_read": "팍사",
+       "ex": {
+        "vi": "Jangan paksa dia makan.",
+        "ko": "그에게 먹으라고 강요하지 마라."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "jamur",
+       "ko": "버섯, 곰팡이",
+       "pos": "명",
+       "kr_read": "자무르",
+       "ex": {
+        "vi": "Roti ini berjamur.",
+        "ko": "이 빵에는 곰팡이가 폈다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "sumpit",
+       "ko": "젓가락",
+       "pos": "명",
+       "kr_read": "숨삣",
+       "ex": {
+        "vi": "Dia pandai memakai sumpit.",
+        "ko": "그는 젓가락질을 잘한다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "garpu",
+       "ko": "포크",
+       "pos": "명",
+       "kr_read": "가르뿌",
+       "ex": {
+        "vi": "Saya makan mi dengan garpu.",
+        "ko": "나는 포크로 면을 먹는다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "cangkir",
+       "ko": "잔, 컵",
+       "pos": "명",
+       "kr_read": "짱끼르",
+       "ex": {
+        "vi": "Dia minum teh dari cangkir.",
+        "ko": "그는 찻잔으로 차를 마신다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "koper",
+       "ko": "여행 가방",
+       "pos": "명",
+       "kr_read": "꼬뻬르",
+       "ex": {
+        "vi": "Koper saya berat sekali.",
+        "ko": "내 여행 가방은 너무 무겁다."
+       },
+       "ex_src": "claude_new"
+      }
+     ]
+    },
+    {
+     "title": "Papan Tulis · 6부",
+     "sub": "수업 필기",
+     "words": [
+      {
+       "vi": "pengambilan bagasi",
+       "ko": "수하물 수취",
+       "pos": "명",
+       "kr_read": "쁭암빌란 바가시",
+       "ex": {
+        "vi": "Pengambilan bagasi ada di lantai satu.",
+        "ko": "수하물 수취는 1층에 있다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "gerai",
+       "ko": "매장, 창구",
+       "pos": "명",
+       "kr_read": "그라이",
+       "ex": {
+        "vi": "Gerai kopi itu buka pagi.",
+        "ko": "그 커피 매장은 아침에 연다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "pramugari",
+       "ko": "여승무원",
+       "pos": "명",
+       "kr_read": "쁘라무가리",
+       "ex": {
+        "vi": "Pramugari membagikan makanan.",
+        "ko": "승무원이 음식을 나눠 준다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "pramugara",
+       "ko": "남승무원",
+       "pos": "명",
+       "kr_read": "쁘라무가라",
+       "ex": {
+        "vi": "Pramugara itu membantu penumpang.",
+        "ko": "그 남승무원이 승객을 도왔다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "sembahyang",
+       "ko": "예배·기도하다",
+       "pos": "동",
+       "kr_read": "섬바향",
+       "ex": {
+        "vi": "Ibu sembahyang di rumah.",
+        "ko": "어머니는 집에서 기도하신다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "tiket masuk",
+       "ko": "입장권",
+       "pos": "명",
+       "kr_read": "띠껫 마숙",
+       "ex": {
+        "vi": "Tiket masuk museum sepuluh ribu.",
+        "ko": "박물관 입장권은 만 루피아다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "penginapan",
+       "ko": "숙소",
+       "pos": "명",
+       "kr_read": "쁭이납안",
+       "ex": {
+        "vi": "Penginapan ini murah.",
+        "ko": "이 숙소는 저렴하다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "taksi",
+       "ko": "택시",
+       "pos": "명",
+       "kr_read": "딱시",
+       "ex": {
+        "vi": "Kami naik taksi ke bandara.",
+        "ko": "우리는 택시로 공항에 갔다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "menawar",
+       "ko": "흥정하다, 깎다",
+       "pos": "동",
+       "kr_read": "머나와르",
+       "ex": {
+        "vi": "Dia pandai menawar harga.",
+        "ko": "그는 가격을 잘 깎는다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "jemput",
+       "ko": "마중하다, 데리러 가다",
+       "pos": "동",
+       "kr_read": "점풋",
+       "ex": {
+        "vi": "Saya jemput kamu di stasiun.",
+        "ko": "역으로 데리러 갈게."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "jempol",
+       "ko": "엄지손가락",
+       "pos": "명",
+       "kr_read": "점폴",
+       "ex": {
+        "vi": "Dia mengacungkan jempol.",
+        "ko": "그는 엄지를 치켜들었다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "nebeng",
+       "ko": "얻어 타다",
+       "pos": "동",
+       "kr_read": "느벵",
+       "ex": {
+        "vi": "Boleh saya nebeng sampai kantor?",
+        "ko": "사무실까지 얻어 타도 될까요?"
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "menculik",
+       "ko": "납치하다",
+       "pos": "동",
+       "kr_read": "먼쭐릭",
+       "ex": {
+        "vi": "Penjahat itu menculik anak kecil.",
+        "ko": "그 범인이 어린아이를 납치했다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "pelan-pelan",
+       "ko": "천천히",
+       "pos": "부",
+       "kr_read": "쁠란쁠란",
+       "ex": {
+        "vi": "Bicara pelan-pelan, ya.",
+        "ko": "천천히 말해 주세요."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "pelayan",
+       "ko": "종업원",
+       "pos": "명",
+       "kr_read": "쁠라얀",
+       "ex": {
+        "vi": "Pelayan itu mencatat pesanan kami.",
+        "ko": "종업원이 우리 주문을 적었다."
+       },
+       "ex_src": "claude_new"
+      }
+     ]
+    },
+    {
+     "title": "Papan Tulis · 7부",
+     "sub": "수업 필기",
+     "words": [
+      {
+       "vi": "kosong",
+       "ko": "빈",
+       "pos": "형",
+       "kr_read": "꼬송",
+       "ex": {
+        "vi": "Kursi ini masih kosong.",
+        "ko": "이 의자는 아직 비어 있다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "teknisi",
+       "ko": "기술자",
+       "pos": "명",
+       "kr_read": "떽니시",
+       "ex": {
+        "vi": "Teknisi itu memperbaiki mesin.",
+        "ko": "기술자가 기계를 고친다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "papan menu",
+       "ko": "메뉴판",
+       "pos": "명",
+       "kr_read": "빠빤 메누",
+       "ex": {
+        "vi": "Lihat papan menu di dinding.",
+        "ko": "벽에 있는 메뉴판을 보세요."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "periksa ulang",
+       "ko": "다시 확인하다",
+       "pos": "동",
+       "kr_read": "쁘릭사 울랑",
+       "ex": {
+        "vi": "Periksa ulang dokumen Anda.",
+        "ko": "서류를 다시 확인하세요."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "beku",
+       "ko": "얼은, 냉동된",
+       "pos": "형",
+       "kr_read": "브꾸",
+       "ex": {
+        "vi": "Saya beli ikan beku.",
+        "ko": "나는 냉동 생선을 샀다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "haus",
+       "ko": "목마른",
+       "pos": "형",
+       "kr_read": "하우스",
+       "ex": {
+        "vi": "Saya haus sekali.",
+        "ko": "나는 너무 목마르다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "diperhatikan",
+       "ko": "주의되다",
+       "pos": "동",
+       "kr_read": "디쁘르하띠깐",
+       "ex": {
+        "vi": "Hal ini harus diperhatikan.",
+        "ko": "이 점은 유의해야 한다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "tersambung",
+       "ko": "연결되다",
+       "pos": "동",
+       "kr_read": "뜨르삼붕",
+       "ex": {
+        "vi": "Telepon saya sudah tersambung.",
+        "ko": "전화가 연결되었다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "bergabung",
+       "ko": "합류하다",
+       "pos": "동",
+       "kr_read": "브르가붕",
+       "ex": {
+        "vi": "Saya mau bergabung dengan kalian.",
+        "ko": "저도 너희와 함께하고 싶다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "natal",
+       "ko": "크리스마스",
+       "pos": "명",
+       "kr_read": "나딸",
+       "ex": {
+        "vi": "Kami merayakan Natal bersama keluarga.",
+        "ko": "우리는 가족과 크리스마스를 보낸다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "sambutan",
+       "ko": "환영, 인사말",
+       "pos": "명",
+       "kr_read": "삼부딴",
+       "ex": {
+        "vi": "Kepala sekolah memberi sambutan.",
+        "ko": "교장 선생님이 인사말을 했다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "melati",
+       "ko": "재스민",
+       "pos": "명",
+       "kr_read": "믈라띠",
+       "ex": {
+        "vi": "Bunga melati harum sekali.",
+        "ko": "재스민 꽃은 향이 아주 좋다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "hewan peliharaan",
+       "ko": "반려동물",
+       "pos": "명",
+       "kr_read": "헤완 쁠리하라안",
+       "ex": {
+        "vi": "Hewan peliharaan saya adalah kucing.",
+        "ko": "내 반려동물은 고양이다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "mengolok",
+       "ko": "놀리다, 조롱하다",
+       "pos": "동",
+       "kr_read": "멍올록",
+       "ex": {
+        "vi": "Jangan mengolok teman sendiri.",
+        "ko": "친구를 놀리지 마라."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "mengejek",
+       "ko": "놀리다, 비웃다",
+       "pos": "동",
+       "kr_read": "멍에젝",
+       "ex": {
+        "vi": "Mereka mengejek dia di kelas.",
+        "ko": "그들은 교실에서 그를 놀렸다."
+       },
+       "ex_src": "claude_new"
+      }
+     ]
+    },
+    {
+     "title": "Papan Tulis · 8부",
+     "sub": "수업 필기",
+     "words": [
+      {
+       "vi": "bab",
+       "ko": "장, 단원",
+       "pos": "명",
+       "kr_read": "밥",
+       "ex": {
+        "vi": "Kita belajar bab tiga hari ini.",
+        "ko": "오늘은 3과를 배운다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "tenggorokan",
+       "ko": "목구멍",
+       "pos": "명",
+       "kr_read": "뜽고로깐",
+       "ex": {
+        "vi": "Tenggorokan saya sakit.",
+        "ko": "목이 아프다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "laris",
+       "ko": "잘 팔리는",
+       "pos": "형",
+       "kr_read": "라리스",
+       "ex": {
+        "vi": "Kue buatan dia sangat laris.",
+        "ko": "그가 만든 과자는 아주 잘 팔린다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "kepiting",
+       "ko": "게",
+       "pos": "명",
+       "kr_read": "끄삐띵",
+       "ex": {
+        "vi": "Kepiting rebus itu enak.",
+        "ko": "그 삶은 게는 맛있다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "kloset",
+       "ko": "변기",
+       "pos": "명",
+       "kr_read": "끌로셋",
+       "ex": {
+        "vi": "Jangan buang sampah ke kloset.",
+        "ko": "변기에 쓰레기를 버리지 마라."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "buang sampah",
+       "ko": "쓰레기를 버리다",
+       "pos": "동",
+       "kr_read": "부앙 삼빠",
+       "ex": {
+        "vi": "Jangan buang sampah sembarangan.",
+        "ko": "쓰레기를 아무 데나 버리지 마라."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "landasan pacu",
+       "ko": "활주로",
+       "pos": "명",
+       "kr_read": "란다산 빠쭈",
+       "ex": {
+        "vi": "Pesawat itu berlari di landasan pacu.",
+        "ko": "비행기가 활주로를 달린다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "angkat tangan",
+       "ko": "손을 들다",
+       "pos": "동",
+       "kr_read": "앙깟 땅안",
+       "ex": {
+        "vi": "Angkat tangan kalau ada pertanyaan.",
+        "ko": "질문 있으면 손을 드세요."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "menginjak",
+       "ko": "밟다",
+       "pos": "동",
+       "kr_read": "멍인작",
+       "ex": {
+        "vi": "Jangan menginjak rumput.",
+        "ko": "잔디를 밟지 마라."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "buaya",
+       "ko": "악어",
+       "pos": "명",
+       "kr_read": "부아야",
+       "ex": {
+        "vi": "Ada buaya di sungai itu.",
+        "ko": "그 강에는 악어가 있다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "kolam rendam",
+       "ko": "온천탕, 수영 후 담그는 풀",
+       "pos": "명",
+       "kr_read": "꼴람 른담",
+       "ex": {
+        "vi": "Kolam rendam itu airnya dingin.",
+        "ko": "그 입욕 풀은 물이 차갑다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "tergelincir",
+       "ko": "미끄러지다",
+       "pos": "동",
+       "kr_read": "뜨르글린찌르",
+       "ex": {
+        "vi": "Dia tergelincir di lantai basah.",
+        "ko": "그는 젖은 바닥에서 미끄러졌다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "rumput",
+       "ko": "풀, 잔디",
+       "pos": "명",
+       "kr_read": "룸뿟",
+       "ex": {
+        "vi": "Rumput di taman itu hijau.",
+        "ko": "그 공원의 잔디는 푸르다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "lengah",
+       "ko": "방심한",
+       "pos": "형",
+       "kr_read": "릉아",
+       "ex": {
+        "vi": "Dia lengah, jadi dompetnya hilang.",
+        "ko": "그는 방심해서 지갑을 잃어버렸다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "enggak",
+       "ko": "아니, ~않다(구어)",
+       "pos": "부",
+       "kr_read": "응각",
+       "ex": {
+        "vi": "Enggak, saya nggak mau.",
+        "ko": "아니, 나는 싫어."
+       },
+       "ex_src": "claude_new"
+      }
+     ]
+    },
+    {
+     "title": "Papan Tulis · 9부",
+     "sub": "수업 필기",
+     "words": [
+      {
+       "vi": "mengetes",
+       "ko": "테스트하다",
+       "pos": "동",
+       "kr_read": "멍에떼스",
+       "ex": {
+        "vi": "Guru mengetes kemampuan murid.",
+        "ko": "선생님이 학생들의 실력을 테스트한다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "berbakat",
+       "ko": "재능 있는",
+       "pos": "형",
+       "kr_read": "브르바깟",
+       "ex": {
+        "vi": "Dia sangat berbakat menyanyi.",
+        "ko": "그는 노래에 재능이 있다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "mengoceh",
+       "ko": "재잘대다, 떠들다",
+       "pos": "동",
+       "kr_read": "멍오쩨",
+       "ex": {
+        "vi": "Anak itu mengoceh sepanjang hari.",
+        "ko": "그 아이는 하루 종일 재잘댄다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "lega",
+       "ko": "안도한, 후련한",
+       "pos": "형",
+       "kr_read": "레가",
+       "ex": {
+        "vi": "Saya lega setelah ujian selesai.",
+        "ko": "시험이 끝나서 후련하다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "pantang",
+       "ko": "금기인, 삼가는",
+       "pos": "형",
+       "kr_read": "빤땅",
+       "ex": {
+        "vi": "Daging babi pantang bagi mereka.",
+        "ko": "돼지고기는 그들에게 금기다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "sumpah",
+       "ko": "맹세",
+       "pos": "명",
+       "kr_read": "숨파",
+       "ex": {
+        "vi": "Dia berani sumpah tidak bohong.",
+        "ko": "그는 거짓이 아니라고 맹세했다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "masuk akal",
+       "ko": "말이 되다, 이치에 맞다",
+       "pos": "표현",
+       "kr_read": "마숙 아깔",
+       "ex": {
+        "vi": "Alasannya masuk akal.",
+        "ko": "그 이유는 말이 된다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "jelek",
+       "ko": "못생긴, 나쁜",
+       "pos": "형",
+       "kr_read": "즐렉",
+       "ex": {
+        "vi": "Cuaca hari ini jelek.",
+        "ko": "오늘 날씨는 나쁘다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "gaji bersih",
+       "ko": "세후 월급",
+       "pos": "명",
+       "kr_read": "가지 브르시",
+       "ex": {
+        "vi": "Gaji bersih saya lima juta.",
+        "ko": "내 세후 월급은 오백만이다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "gaji kotor",
+       "ko": "세전 월급",
+       "pos": "명",
+       "kr_read": "가지 꼬또르",
+       "ex": {
+        "vi": "Gaji kotor belum dipotong pajak.",
+        "ko": "세전 월급은 아직 세금이 빠지지 않았다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "kota besar",
+       "ko": "대도시",
+       "pos": "명",
+       "kr_read": "꼬따 브사르",
+       "ex": {
+        "vi": "Jakarta adalah kota besar.",
+        "ko": "자카르타는 대도시다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "kota kecil",
+       "ko": "작은 도시",
+       "pos": "명",
+       "kr_read": "꼬따 끄찔",
+       "ex": {
+        "vi": "Dia tinggal di kota kecil.",
+        "ko": "그는 작은 도시에 산다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "perkebunan",
+       "ko": "농장, 플랜테이션",
+       "pos": "명",
+       "kr_read": "쁘르끄분안",
+       "ex": {
+        "vi": "Perkebunan teh itu luas.",
+        "ko": "그 차 농장은 넓다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "kenyataan",
+       "ko": "현실",
+       "pos": "명",
+       "kr_read": "끄냐따안",
+       "ex": {
+        "vi": "Kenyataan tidak seindah mimpi.",
+        "ko": "현실은 꿈만큼 아름답지 않다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "membayangkan",
+       "ko": "상상하다",
+       "pos": "동",
+       "kr_read": "멤바양깐"
+      }
+     ]
+    },
+    {
+     "title": "Papan Tulis · 10부",
+     "sub": "수업 필기",
+     "words": [
+      {
+       "vi": "jam sibuk",
+       "ko": "러시아워",
+       "pos": "명",
+       "kr_read": "잠 시북",
+       "ex": {
+        "vi": "Hindari jam sibuk pagi hari.",
+        "ko": "아침 러시아워를 피하세요."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "puasa",
+       "ko": "금식, 단식",
+       "pos": "명",
+       "kr_read": "뿌아사",
+       "ex": {
+        "vi": "Bulan puasa dimulai besok.",
+        "ko": "금식 달이 내일 시작된다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "air liur",
+       "ko": "침",
+       "pos": "명",
+       "kr_read": "아이르 리우르",
+       "ex": {
+        "vi": "Air liur anak itu menetes.",
+        "ko": "그 아이의 침이 흘렀다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "memuji",
+       "ko": "칭찬하다",
+       "pos": "동",
+       "kr_read": "멤무지",
+       "ex": {
+        "vi": "Guru memuji hasil kerja murid.",
+        "ko": "선생님이 학생의 결과를 칭찬했다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "pujian",
+       "ko": "칭찬",
+       "pos": "명",
+       "kr_read": "뿌지안",
+       "ex": {
+        "vi": "Dia senang menerima pujian.",
+        "ko": "그는 칭찬받아서 기쁘다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "pengaman",
+       "ko": "안전 장치",
+       "pos": "명",
+       "kr_read": "쁭아만",
+       "ex": {
+        "vi": "Sabuk pengaman wajib dipakai.",
+        "ko": "안전벨트는 반드시 매야 한다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "sabuk",
+       "ko": "벨트",
+       "pos": "명",
+       "kr_read": "사북",
+       "ex": {
+        "vi": "Dia memakai sabuk hitam.",
+        "ko": "그는 검은 벨트를 맸다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "mendarat",
+       "ko": "착륙하다",
+       "pos": "동",
+       "kr_read": "먼다랏",
+       "ex": {
+        "vi": "Pesawat mendarat dengan aman.",
+        "ko": "비행기가 안전하게 착륙했다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "mengantre",
+       "ko": "줄을 서다",
+       "pos": "동",
+       "kr_read": "멍안뜨레",
+       "ex": {
+        "vi": "Kami mengantre di depan loket.",
+        "ko": "우리는 매표소 앞에 줄을 섰다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "logam",
+       "ko": "금속",
+       "pos": "명",
+       "kr_read": "로감",
+       "ex": {
+        "vi": "Cincin ini terbuat dari logam.",
+        "ko": "이 반지는 금속으로 만들었다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "gunting",
+       "ko": "가위",
+       "pos": "명",
+       "kr_read": "군띵",
+       "ex": {
+        "vi": "Saya potong kertas dengan gunting.",
+        "ko": "나는 가위로 종이를 자른다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "alat cukur",
+       "ko": "면도기",
+       "pos": "명",
+       "kr_read": "알랏 쭈꾸르",
+       "ex": {
+        "vi": "Alat cukur tidak boleh dibawa.",
+        "ko": "면도기는 가지고 탈 수 없다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "memindai",
+       "ko": "스캔하다",
+       "pos": "동",
+       "kr_read": "멤민다이",
+       "ex": {
+        "vi": "Petugas memindai tas saya.",
+        "ko": "직원이 내 가방을 스캔했다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "sidik jari",
+       "ko": "지문",
+       "pos": "명",
+       "kr_read": "시딕 자리",
+       "ex": {
+        "vi": "Sidik jari saya dipindai.",
+        "ko": "내 지문이 스캔되었다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "penerjemah",
+       "ko": "번역가, 통역사",
+       "pos": "명",
+       "kr_read": "쁘너르즈마",
+       "ex": {
+        "vi": "Dia bekerja sebagai penerjemah.",
+        "ko": "그는 번역가로 일한다."
+       },
+       "ex_src": "claude_new"
+      }
+     ]
+    },
+    {
+     "title": "Papan Tulis · 11부",
+     "sub": "수업 필기",
+     "words": [
+      {
+       "vi": "bajaj",
+       "ko": "바자이(삼륜 택시)",
+       "pos": "명",
+       "kr_read": "바자이",
+       "ex": {
+        "vi": "Kami naik bajaj ke pasar.",
+        "ko": "우리는 바자이를 타고 시장에 갔다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "delman",
+       "ko": "마차",
+       "pos": "명",
+       "kr_read": "델만",
+       "ex": {
+        "vi": "Wisatawan naik delman keliling kota.",
+        "ko": "관광객이 마차를 타고 시내를 돈다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "feri",
+       "ko": "페리",
+       "pos": "명",
+       "kr_read": "페리",
+       "ex": {
+        "vi": "Kami naik feri ke pulau.",
+        "ko": "우리는 페리를 타고 섬에 갔다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "cakep",
+       "ko": "잘생긴, 예쁜(구어)",
+       "pos": "형",
+       "kr_read": "짜껩",
+       "ex": {
+        "vi": "Pemandangannya cakep banget.",
+        "ko": "경치가 정말 멋지다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "perahu karet",
+       "ko": "고무보트",
+       "pos": "명",
+       "kr_read": "쁘라후 까렛",
+       "ex": {
+        "vi": "Kami naik perahu karet di sungai.",
+        "ko": "우리는 강에서 고무보트를 탔다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "ban",
+       "ko": "타이어, 튜브",
+       "pos": "명",
+       "kr_read": "반",
+       "ex": {
+        "vi": "Ban mobil saya bocor.",
+        "ko": "내 차 타이어가 펑크났다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "diseimbangkan",
+       "ko": "균형이 맞춰지다",
+       "pos": "동",
+       "kr_read": "디세임방깐",
+       "ex": {
+        "vi": "Beban harus diseimbangkan.",
+        "ko": "짐은 균형을 맞춰야 한다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "arus",
+       "ko": "물살, 전류",
+       "pos": "명",
+       "kr_read": "아루스",
+       "ex": {
+        "vi": "Arus sungai ini deras.",
+        "ko": "이 강의 물살은 세다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "tantangan",
+       "ko": "도전, 과제",
+       "pos": "명",
+       "kr_read": "딴땅안",
+       "ex": {
+        "vi": "Pekerjaan ini penuh tantangan.",
+        "ko": "이 일은 도전으로 가득하다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "menutupi",
+       "ko": "덮다, 가리다",
+       "pos": "동",
+       "kr_read": "머누뚜삐",
+       "ex": {
+        "vi": "Awan menutupi matahari.",
+        "ko": "구름이 해를 가렸다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "menghalangi",
+       "ko": "가로막다",
+       "pos": "동",
+       "kr_read": "멍할랑이",
+       "ex": {
+        "vi": "Jangan menghalangi jalan.",
+        "ko": "길을 막지 마라."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "hujan deras",
+       "ko": "폭우",
+       "pos": "명",
+       "kr_read": "후잔 드라스",
+       "ex": {
+        "vi": "Hujan deras turun semalam.",
+        "ko": "어젯밤 폭우가 내렸다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "woles",
+       "ko": "느긋한(구어)",
+       "pos": "형",
+       "kr_read": "월레스",
+       "ex": {
+        "vi": "Woles aja, jangan panik.",
+        "ko": "느긋하게, 당황하지 마."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "gini",
+       "ko": "이렇게(구어)",
+       "pos": "대",
+       "kr_read": "기니",
+       "ex": {
+        "vi": "Jangan gini terus, ya.",
+        "ko": "계속 이러지 마."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "gitu",
+       "ko": "그렇게(구어)",
+       "pos": "대",
+       "kr_read": "기뚜",
+       "ex": {
+        "vi": "Kok gitu sih?",
+        "ko": "왜 그래?"
+       },
+       "ex_src": "claude_new"
+      }
+     ]
+    },
+    {
+     "title": "Papan Tulis · 12부",
+     "sub": "수업 필기",
+     "words": [
+      {
+       "vi": "begini",
+       "ko": "이렇게",
+       "pos": "대",
+       "kr_read": "브기니",
+       "ex": {
+        "vi": "Cara membuatnya begini.",
+        "ko": "만드는 방법은 이렇다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "tepian",
+       "ko": "가장자리, 물가",
+       "pos": "명",
+       "kr_read": "뜨삐안",
+       "ex": {
+        "vi": "Kami duduk di tepian sungai.",
+        "ko": "우리는 강가에 앉았다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "lintasan",
+       "ko": "코스, 궤도",
+       "pos": "명",
+       "kr_read": "린따산",
+       "ex": {
+        "vi": "Lintasan lari ini sepanjang satu kilometer.",
+        "ko": "이 달리기 코스는 1km다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "merawat",
+       "ko": "돌보다",
+       "pos": "동",
+       "kr_read": "므라왓",
+       "ex": {
+        "vi": "Dia merawat neneknya yang sakit.",
+        "ko": "그는 아픈 할머니를 돌본다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "bepergian",
+       "ko": "여행하다, 외출하다",
+       "pos": "동",
+       "kr_read": "브쁘르기안",
+       "ex": {
+        "vi": "Dia sering bepergian ke luar kota.",
+        "ko": "그는 자주 다른 도시로 여행한다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "seharian",
+       "ko": "하루 종일",
+       "pos": "부",
+       "kr_read": "스하리안",
+       "ex": {
+        "vi": "Saya di rumah seharian.",
+        "ko": "나는 하루 종일 집에 있었다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "sepanjang hari",
+       "ko": "하루 종일",
+       "pos": "부",
+       "kr_read": "스빤장 하리",
+       "ex": {
+        "vi": "Hujan turun sepanjang hari.",
+        "ko": "하루 종일 비가 내렸다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "pemandu",
+       "ko": "가이드",
+       "pos": "명",
+       "kr_read": "쁘만두",
+       "ex": {
+        "vi": "Pemandu itu menjelaskan sejarah kota.",
+        "ko": "가이드가 도시 역사를 설명했다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "menemani",
+       "ko": "동행하다",
+       "pos": "동",
+       "kr_read": "머느마니",
+       "ex": {
+        "vi": "Saya menemani nenek ke dokter.",
+        "ko": "나는 할머니를 모시고 병원에 갔다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "rincian",
+       "ko": "세부 내용",
+       "pos": "명",
+       "kr_read": "린시안",
+       "ex": {
+        "vi": "Lihat rincian jadwal di kertas.",
+        "ko": "세부 일정은 종이를 보세요."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "tahun baru",
+       "ko": "새해",
+       "pos": "명",
+       "kr_read": "따훈 바루",
+       "ex": {
+        "vi": "Selamat Tahun Baru!",
+        "ko": "새해 복 많이 받으세요!"
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "banget",
+       "ko": "엄청, 매우(구어)",
+       "pos": "부",
+       "kr_read": "방엣",
+       "ex": {
+        "vi": "Murah banget!",
+        "ko": "엄청 싸다!"
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "bagikan",
+       "ko": "나눠 주다",
+       "pos": "동",
+       "kr_read": "바기깐",
+       "ex": {
+        "vi": "Tolong bagikan kertas ini.",
+        "ko": "이 종이를 나눠 주세요."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "bacakan",
+       "ko": "읽어 주다",
+       "pos": "동",
+       "kr_read": "바짜깐",
+       "ex": {
+        "vi": "Ibu membacakan dongeng untuk anak.",
+        "ko": "엄마가 아이에게 동화를 읽어 준다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "eksekutif",
+       "ko": "임원, 고급의",
+       "pos": "명",
+       "kr_read": "엑세꾸띠프",
+       "ex": {
+        "vi": "Dia duduk di kelas eksekutif.",
+        "ko": "그는 이그제큐티브석에 앉았다."
+       },
+       "ex_src": "claude_new"
+      }
+     ]
+    },
+    {
+     "title": "Papan Tulis · 13부",
+     "sub": "수업 필기",
+     "words": [
+      {
+       "vi": "alun-alun",
+       "ko": "마을 광장",
+       "pos": "명",
+       "kr_read": "알룬알룬",
+       "ex": {
+        "vi": "Anak-anak bermain di alun-alun.",
+        "ko": "아이들이 광장에서 논다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "pecandu",
+       "ko": "중독자",
+       "pos": "명",
+       "kr_read": "쁘짠두",
+       "ex": {
+        "vi": "Dia pecandu kopi.",
+        "ko": "그는 커피 중독자다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "buatan",
+       "ko": "~제, 인공의",
+       "pos": "명",
+       "kr_read": "부아딴",
+       "ex": {
+        "vi": "Kue buatan ibu paling enak.",
+        "ko": "엄마가 만든 과자가 제일 맛있다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "titik",
+       "ko": "점, 지점",
+       "pos": "명",
+       "kr_read": "띠띡",
+       "ex": {
+        "vi": "Titik kumpul ada di depan.",
+        "ko": "집합 지점은 앞쪽이다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "selir",
+       "ko": "후궁, 첩",
+       "pos": "명",
+       "kr_read": "슬리르",
+       "ex": {
+        "vi": "Raja itu punya banyak selir.",
+        "ko": "그 왕은 후궁이 많았다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "kangen",
+       "ko": "그리워하다",
+       "pos": "동",
+       "kr_read": "깡은",
+       "ex": {
+        "vi": "Saya kangen keluarga.",
+        "ko": "가족이 보고 싶다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "rindu",
+       "ko": "그리워하다",
+       "pos": "동",
+       "kr_read": "린두",
+       "ex": {
+        "vi": "Dia rindu kampung halaman.",
+        "ko": "그는 고향이 그립다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "ngangenin",
+       "ko": "그리운(구어)",
+       "pos": "형",
+       "kr_read": "응앙은인",
+       "ex": {
+        "vi": "Masakan ibu ngangenin.",
+        "ko": "엄마 음식이 그립다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "diserang",
+       "ko": "공격당하다",
+       "pos": "동",
+       "kr_read": "디스랑",
+       "ex": {
+        "vi": "Kota itu diserang musuh.",
+        "ko": "그 도시는 적에게 공격당했다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "semau",
+       "ko": "마음대로",
+       "pos": "부",
+       "kr_read": "스마우",
+       "ex": {
+        "vi": "Pilih semau kamu.",
+        "ko": "네 마음대로 골라."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "pinjam",
+       "ko": "빌리다",
+       "pos": "동",
+       "kr_read": "삔잠",
+       "ex": {
+        "vi": "Boleh saya pinjam pulpen?",
+        "ko": "펜 좀 빌려도 될까요?"
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "meminjam",
+       "ko": "빌리다",
+       "pos": "동",
+       "kr_read": "머민잠",
+       "ex": {
+        "vi": "Saya meminjam buku dari perpustakaan.",
+        "ko": "나는 도서관에서 책을 빌렸다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "merekomendasikan",
+       "ko": "추천하다",
+       "pos": "동",
+       "kr_read": "머레꼬멘다시깐",
+       "ex": {
+        "vi": "Dia merekomendasikan restoran itu.",
+        "ko": "그는 그 식당을 추천했다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "direkomendasikan",
+       "ko": "추천되다",
+       "pos": "동",
+       "kr_read": "디레꼬멘다시깐",
+       "ex": {
+        "vi": "Hotel ini direkomendasikan teman saya.",
+        "ko": "이 호텔은 내 친구가 추천했다."
+       },
+       "ex_src": "claude_new"
+      },
+      {
+       "vi": "stroberi",
+       "ko": "딸기",
+       "pos": "명",
+       "kr_read": "스뜨로베리",
+       "ex": {
+        "vi": "Kami memetik stroberi di kebun.",
+        "ko": "우리는 밭에서 딸기를 땄다."
        },
        "ex_src": "claude_new"
       }
