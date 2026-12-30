@@ -3099,17 +3099,21 @@ function studyWordsEntry(scroll) {
   const rows = [];
   // ③④⑤ 교재 · 단어시험 · 수업 단어
   /* 22기 단어 시험 자료는 테스트 → 매일 단어 시험으로 옮겼다 (대표님 결정 2026-09-30: 같은 자료로 들어가는 문이 둘이면 헷갈린다). 복습 창고(bsrs)·지난 진도는 그대로 */
-  [['main', '교재']].forEach(([key, title]) => {   // '선배 단어 시험 자료' 칸은 지웠다 (대표님 2026-10-03 "선배 단어 완전 삭제") — 일상·직무에 섞여 들어간 낱말은 그대로
-    const src = GYBM && GYBM.find(s => s.key === key);
-    if (!src) { rows.push({ key, title, sub: '', done: 0, all: 0, nodes: null }); return; }
-    const nodes = src.lessons.map((l, li) => ({ key: gybmKey(key, li), title: (key === 'main' && chLabel(l.title) ? chLabel(l.title) + ' · ' : '') + l.title,   // 과 번호 (대표님 2026-10-26)
-      sub: (l.sub ? l.sub + ' · ' : '') + l.words.length + tr('단어') + (l.words.some(isCore) ? ' · ' + tr('핵심') + ' ' + l.words.filter(isCore).length : ''),
-      rel: key === 'main' ? tlinkMain(l.title) : '',   // 관련 일상 주제 (2026-09-29)
-      num: li + 1, done: !!bdone()[gybmKey(key, li)],
-      fn: () => { SBOX = 'bsrs'; dive(back); startLearn({ theme: l.title, day: gybmKey(key, li), basic: 1, words: l.words }); } }));
-    rows.push({ key, title, sub: src.lessons.length + tr('레슨') + ' · ' + src.lessons.reduce((a, l) => a + l.words.length, 0).toLocaleString('ko-KR') + tr('단어'),
-      done: nodes.filter(x => x.done).length, all: nodes.length, nodes });
-  });
+  /* 인도네시아 앱: '교재' 한 칸 대신 BIPA 권마다 한 칸 (2026-12-30) */
+  { const src = GYBM && GYBM.find(s => s.key === 'main');
+    [1, 2, 3, 4].forEach(v => {
+      const key = 'bipa' + v, title = 'BIPA ' + v + tr('권');
+      if (!src) { rows.push({ key, title, sub: '', done: 0, all: 0, nodes: null }); return; }
+      const nodes = [];
+      src.lessons.forEach((l, li) => {
+        const ck = chKeyOf(l.title);
+        if (!ck || ck.split('-')[0] !== String(v)) return;
+        nodes.push({ key: gybmKey('main', li), title: chLabel(l.title) + ' · ' + l.title,
+          sub: (l.sub ? l.sub + ' · ' : '') + l.words.length + tr('단어'), num: nodes.length + 1, done: !!bdone()[gybmKey('main', li)],
+          fn: () => { SBOX = 'bsrs'; dive(back); startLearn({ theme: l.title, day: gybmKey('main', li), basic: 1, words: l.words }); } });
+      });
+      rows.push({ key, title, sub: nodes.length + tr('레슨'), done: nodes.filter(x => x.done).length, all: nodes.length, nodes });
+    }); }
   // 처음엔 다 접혀 있다 — 갈래를 눌러야 그 안이 보인다 (대표님 지시 2026-09-27)
   /* 내 단어장 카드는 홈(베트남 기사 위)으로 옮겼다 (대표님 2026-10-08) */
   rows.forEach(r => accRow(b, r, WOPEN === r.key, () => { WOPEN = WOPEN === r.key ? null : r.key; studyWordsEntry(true); }, scroll));
