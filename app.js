@@ -3200,6 +3200,17 @@ function studyGramEntry(scroll) {
       .catch(() => { b.textContent = ''; b.append(el('p', 'lede', tr('불러오지 못했습니다'))); });
     return;
   }
+  /* 인도네시아 앱: 교재 권(BIPA 1~4)마다 한 줄 — 과별 문법 길로 들어간다 (2026-12-30) */
+  GRAM.books.forEach((bk, bi) => {
+    let all = 0, done = 0;
+    bk.bai.forEach((x, ni) => { all++; if (S.done[gkey(bi, ni)]) done++; });
+    const c = el('button', 'hubcard');
+    c.innerHTML = `<span class="hubbody"><b class="hubt2">${esc(bk.book)}</b></span><span class="accpill">${done}/${all}</span><svg class="hubchev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>`;
+    c.onclick = () => { dive(back); drawGramBook(bi); };
+    b.append(c);
+  });
+  show('sub', '문법', true);
+  return;
   /* 두 눈으로 본다 (대표님 지시 2026-09-30 밤: "메인교재·사이드자료·줌 수업 자료가 문법 파트의 교재 파트가 되어야 한다. 내가 말한 문법은 초반에 다").
      46과는 그대로(열쇠 'H과'·진도 안 깨짐). 같은 과를 두 갈래로 늘어놓는다 — 한 과가 여러 묶음에 들어갈 수 있다.
      ① 수준별: 초급 = 메인 1권에서 온 과 + 줌 수업 과 + 17과(ở đâu·đi đâu, 2권 2과) + 사이드 기초에서만 온 필수 과(14·18·20·23).
