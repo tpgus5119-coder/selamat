@@ -11021,9 +11021,9 @@ function pickMode(w, lv) {
   // 문장은 알아듣기·말하기 위주, 그리고 **퍼즐**로 어순을 만져 본다
   /* 말하기(say·shadow)는 문제에서 뺐다 */
   if (w.sent) return r < .30 ? 'listen' : r < .70 ? 'puzzle' : 'puzzle_vi';   // 뜻 듣고 배열(puzzle_ko)은 뺐다 — 듣는 것은 인도네시아어만
-  if (lv >= 2) return r < .24 ? 'type' : r < .44 ? 'listen' : r < .62 ? 'read' : r < .76 ? 'read_ko' : r < .90 ? 'tone' : 'match';
-  if (lv >= 1) return r < .22 ? 'type' : r < .44 ? 'listen' : r < .64 ? 'read' : r < .78 ? 'read_ko' : r < .90 ? 'tone' : 'match';
-  return r < .16 ? 'type' : r < .44 ? 'listen' : r < .68 ? 'read' : r < .82 ? 'read_ko' : r < .92 ? 'tone' : 'match';
+  if (lv >= 2) return r < .24 ? 'type' : r < .44 ? 'listen' : r < .62 ? 'read' : r < .76 ? 'read_ko' : r < .90 ? 'read' : 'match';
+  if (lv >= 1) return r < .22 ? 'type' : r < .44 ? 'listen' : r < .64 ? 'read' : r < .78 ? 'read_ko' : r < .90 ? 'read' : 'match';
+  return r < .16 ? 'type' : r < .44 ? 'listen' : r < .68 ? 'read' : r < .82 ? 'read_ko' : r < .92 ? 'read' : 'match';
 }
 /* 단어 → 속한 세트 색인. 오답 보기를 같은 세트에서 뽑기 위한 것 —
    엉뚱한 세트의 단어가 보기로 나오면 뜻만 슬쩍 봐도 답이 티가 난다. */
@@ -11139,7 +11139,7 @@ function buildSetQuestions(words) {
      15단어 세트에서 10 → 알아보기 10 · 20 → 알아보기 15 + 만들기 5 · 30 → 15 + 15 */
   const N = qN(), mix = a => a.slice().sort(() => Math.random() - .5);
   const recW = words.length <= N ? words : mix(words).slice(0, N);
-  const rec = buildQuestions(recW, ['listen', 'read', 'read_ko', 'match', 'tone', 'listen', 'read']);
+  const rec = buildQuestions(recW, ['listen', 'read', 'read_ko', 'match', 'listen', 'read']);
   const k = Math.min(words.length, N - recW.length);
   const prod = k > 0 ? buildQuestions(mix(words).slice(0, k), ['type']) : [];   // 말하기는 뺐다 — 만들어 내기는 타이핑만
   return rec.concat(prod);
