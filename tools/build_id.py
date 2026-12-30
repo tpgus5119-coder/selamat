@@ -1,0 +1,40 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""BIPA 1~4권 낱말(data/_src/words_v*.tsv, 교재 글층에서 뽑아 직접 뜻·예문을 붙임) → data/gybm.json (앱이 읽는 틀 그대로).
+권 차례 → 같은 낱말은 처음 나온 곳에만. Unit 마다 15개씩 끊어 레슨으로. 쓰기: python3 tools/build_id.py"""
+import json, pathlib, unicodedata as U
+R = pathlib.Path(__file__).resolve().parent.parent
+T = {1: ['Salam|인사', 'Perkenalan Ni Luh|소개', 'Keluargaku|우리 가족', 'Ulang Tahunku|내 생일', 'Liburanku|내 휴가', 'Aktivitas Harianku|하루 일과', 'Hobi Kami|우리 취미', 'Sifat-Sifat Temanku|친구의 성격', 'Arah, Letak, dan Lokasi|방향·위치', 'Pengalaman Meli|멜리의 경험'],
+     2: ['Alat Musik Kesukaan|좋아하는 악기', 'Pekerjaan Saya|내 직업', 'Pengumuman|안내 방송', 'Belanja di Pasar|시장 쇼핑', 'Makanan Kesukaan|좋아하는 음식', 'Lingkungan Rumahku|우리 동네', 'Olahraga Kesukaanku|좋아하는 운동', 'Naik Transportasi Umum|대중교통', 'Cerita Liburanku|휴가 이야기', 'Obat dan Penyakit|약과 질병'],
+     3: ['Ucapan Selamat, Harapan, dan Doa|축하·소망·기도', 'Pelestarian Alam|자연 보전', 'Film Favorit|좋아하는 영화', 'Makanan Sehat|건강 음식', 'Aktivitas Sehari-hari|일상 활동', 'Surat Keluhan|항의 편지', 'Pahlawan Indonesia|인도네시아 영웅', 'Peristiwa Alam|자연 현상', 'Dongeng Favorit|좋아하는 동화', 'Hari Libur|공휴일'],
+     4: ['Profesi|직업', 'Surat Pembaca|독자 투고', 'Tempat Bersejarah|역사 유적', 'Media dan Berita|매체와 뉴스', 'Hari Besar Nasional|국가 기념일', 'Pariwisata|관광', 'Kesehatan|건강', 'Cerita Rakyat|민담', 'Lingkungan|환경', 'Tokoh Nasional|국가 인물']}
+N = lambda s: U.normalize('NFC', s).strip()
+seen = set(); units = {}
+for v in (1, 2, 3, 4):
+    for part in 'ab':
+        for l in (R / f'data/_src/words_v{v}{part}.tsv').read_text(encoding='utf-8').splitlines():
+            c = l.split('\t')
+            if len(c) < 7 or not c[0].strip().isdigit(): continue
+            u, w, pos, ko, kr, ex, exko = int(c[0]), N(c[1]).lower().strip(' .,;!?'), c[2], c[3].strip(), c[4].strip(), N(c[5]), c[6].strip()
+            if not w or not ko or w in seen: continue
+            seen.add(w)
+            d = {'vi': w, 'ko': ko, 'pos': pos, 'kr_read': kr}
+            if ex and exko and w.split()[0][:4] in ex.lower(): d['ex'] = {'vi': ex, 'ko': exko}; d['ex_src'] = 'claude_new'
+            units.setdefault((v, u), []).append(d)
+lessons = []; CH = {}
+for (v, u), ws in sorted(units.items()):
+    t, tk = (T[v][u - 1].split('|') if 1 <= u <= 10 else ('Prawacana', '서문(글자·숫자)'))
+    nm = t if u == 0 else (t if sum(1 for vv in T for x in T[vv] if x.split('|')[0] == t) == 1 else f'{t} ({v})')
+    if u == 0: nm = 'Prawacana (서문)'
+    n = max(1, round(len(ws) / 15))
+    for i in range(n):
+        chunk = ws[i::n] if False else ws[i * len(ws) // n:(i + 1) * len(ws) // n]
+        lessons.append({'title': nm + (f' · {i + 1}부' if n > 1 else ''), 'sub': tk, 'words': chunk})
+    CH[f'{v}-{u}'] = {'t': nm, 'ko': tk, 'g': []}
+G = {'note': 'BIPA 1~4권 낱말 (tools/build_id.py)', 'sources': [{'key': 'main', 'label': '메인 교재', 'sub': 'Sahabatku Indonesia BIPA 1~4', 'lessons': lessons}]}
+(R / 'data/gybm.json').write_text(json.dumps(G, ensure_ascii=False, indent=1), encoding='utf-8')
+print('레슨', len(lessons), '낱말', sum(len(l['words']) for l in lessons), '예문', sum(1 for l in lessons for w in l['words'] if w.get('ex')))
+
+# days.json 은 비워 둔다 — 낱말은 '교재'(gybm.json main) 한 곳에만 둔다(중복 금지)
+(R / 'data/days.json').write_text(json.dumps({'meta': {}, 'prep': [], 'tonedrill': [], 'voweldrill': [], 'ruledrill': [], 'days': [], 'eardrill': {}}), encoding='utf-8')
+(R / 'data/textbook_ch.json').write_text(json.dumps({'note': '', 'ch': CH, 'rounds': []}, ensure_ascii=False), encoding='utf-8')

@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0f1115">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="슬라맛">
+<meta name="mobile-web-app-capable" content="yes">
+<title>슬라맛 — 인도네시아어</title>
+<link rel="stylesheet" href="style.css?v=949dc5c1">
+</head>
+<body>
+
+<header id="top">
+  <!-- 머리띠의 홈 단추는 뺐다 (대표님 지시 2026-09-27: 아래 탭에 홈이 늘 있으니 위에는 필요 없다) -->
+  <button id="back" class="ghost" hidden>‹</button>
+  <button id="wxnow" class="ghost wxnow" title="베트남 날씨와 시각" aria-label="날씨와 시각" hidden></button>
+  <div id="crumb" class="crumb" hidden><span></span></div>   <!-- 지금 공부하는 곳: 단어-교재-1 제목 (2026-09-28 밤) -->
+  <h1 id="title">슬라맛</h1>
+  <!-- 내 정보를 우측 상단으로 (대표님 지시, 2026-09-12) — 아래 탭에서는 뺐다 -->
+  <!-- 차례: 남/여 · [단어|발음] · 내 정보 (대표님 지시 2026-09-27). [단어|발음]은 단어 카드에서만 보인다 -->
+  <button id="voice" class="ghost" title="목소리 바꾸기">남</button>
+  <button id="face" class="ghost" type="button" hidden aria-label="단어 면·발음 면 바꾸기"></button>
+  <!-- 오류 보고 — 어느 화면에서든(팝업이 떠 있어도) 지금 화면의 오류를 보낸다 (대표님 지시 2026-09-27) -->
+  <button id="goBug" class="ghost icon bug" title="이 화면 오류 보고" aria-label="이 화면 오류 보고">
+    <svg viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg>
+  </button>
+  <!-- 내 정보 단추는 뺐다 (2026-09-27 오후) — 하루 분량·알림·실력 분석·계정은 홈 아래 설정 덩이에 -->
+</header>
+
+<main>
+  <!-- 홈 — 오늘/내일 학습·복습과 배운/외운/끝낸 숫자, 업적 요약만.
+       업적 전체·분석·옛 메뉴(학습·복습단어장·문화·순위·능력시험·사용법)는
+       모두 내 정보로 옮겼다 (대표님 지시, 2026-09-12: 중복 금지, 홈은 간결하게). -->
+  <section id="home" class="view">
+    <div id="plan" class="plan"></div>
+    <div id="progress" class="progress"></div>
+  </section>
+
+  <!-- 학습 -->
+  <section id="learn" class="view" hidden>
+    <!-- 학습 방법 탭 — 카드 학습/강의/애니메이션/노래 (2026-09-08 대표님 지시).
+         하루5분(자동 진행)에서는 숨기고, 목차에서 레슨을 직접 골랐을 때만 보인다. -->
+    <div id="lessonTabs" class="lessontabs" hidden></div>
+    <div id="card" class="card"></div>
+    <div id="lessonExtra" class="lessonextra" hidden></div>
+    <!-- '‹ 이전 / 다음 ›' 을 뺐다 (대표님 지시) — **밀어서 넘긴다**.
+         마지막 장에서만 단추가 나온다. 진도를 확정하는 자리라 실수로 밀려 넘어가면 안 된다. -->
+    <!-- 화면 좌우에 붙박이 넘김 단추 (대표님 지시 2026-08-31).
+         밀어서 넘기기도 그대로 둔다 — 단추는 밀기를 모르는 사람을 위한 것이다. -->
+    <button id="goPrev" class="pagearrow left" type="button" aria-label="이전">‹</button>
+    <button id="goNext" class="pagearrow right" type="button" aria-label="다음">›</button>
+    <div class="pager">
+      <span id="pos"></span>
+      <div id="qnRow" hidden></div>
+      <button id="next" class="primary big" hidden>다음 ›</button>
+    </div>
+  </section>
+
+  <!-- 퀴즈 -->
+  <section id="quiz" class="view" hidden>
+    <div id="quizBar" class="bar"><div id="quizFill"></div></div>
+    <div id="quizBody"></div>
+  </section>
+
+  <!-- 성조 드릴 -->
+  <section id="tone" class="view" hidden>
+    <div id="toneBody"></div>
+  </section>
+
+  <!-- 규칙 -->
+  <section id="rules" class="view" hidden>
+    <div id="rulesBody"></div>
+  </section>
+
+  <!-- 업적 -->
+  <section id="award" class="view" hidden>
+    <div id="awardBody"></div>
+  </section>
+
+  <!-- 학습 과정 목록 -->
+  <section id="course" class="view" hidden>
+    <ol id="dayList" class="days"></ol>
+  </section>
+
+  <!-- 따라 말하기 -->
+  <section id="speak" class="view" hidden>
+    <div id="speakBody"></div>
+  </section>
+
+  <!-- 자판 -->
+  <section id="type" class="view" hidden>
+    <div id="typeBody"></div>
+  </section>
+
+  <!-- 손글씨 -->
+  <section id="write" class="view" hidden>
+    <div id="writeBody"></div>
+  </section>
+
+  <!-- 베트남 소식 -->
+  <section id="news" class="view" hidden>
+    <div id="newsBody"></div>
+  </section>
+
+  <!-- 날씨 · 시간 -->
+  <section id="wx" class="view" hidden>
+    <div id="wxBody"></div>
+  </section>
+
+  <!-- 하위 메뉴 -->
+  <section id="sub" class="view" hidden>
+    <div id="subBody"></div>
+  </section>
+
+  <!-- 모의고사 -->
+  <section id="exam" class="view" hidden>
+    <div id="examBody"></div>
+  </section>
+
+  <!-- 주간 성적표 -->
+  <section id="week" class="view" hidden>
+    <div id="weekBody"></div>
+  </section>
+
+  <!-- 닉네임 -->
+  <section id="nick" class="view" hidden>
+    <div id="nickBody"></div>
+  </section>
+
+</main>
+
+<!-- 아래 탭 막대 — 홈·학습·테스트·(넷째는 대표님이 정하실 때까지 사전) (대표님 지시 2026-09-27: "1 홈, 2 학습, 3 테스트는 화면 최하단의 버튼") -->
+<nav id="tabbar" class="tabbar" hidden>
+  <button class="tabbtn" data-tab="home" type="button">
+    <svg viewBox="0 0 24 24"><path d="M3.6 11.4 12 4.2l8.4 7.2"/><path d="M5.8 10.6V19a1 1 0 0 0 1 1h3.4v-4.6h3.6V20h3.4a1 1 0 0 0 1-1v-8.4"/></svg>
+    <span>홈</span>
+  </button>
+  <button class="tabbtn" data-tab="study" type="button">
+    <svg viewBox="0 0 24 24"><path d="M4 5.8c2.2-1 5-1 8 .3v13c-3-1.3-5.8-1.3-8-.3z"/><path d="M20 5.8c-2.2-1-5-1-8 .3v13c3-1.3 5.8-1.3 8-.3z"/></svg>
+    <span>학습</span>
+  </button>
+  <button class="tabbtn" data-tab="test" type="button">
+    <svg viewBox="0 0 24 24"><rect x="4.5" y="3.5" width="15" height="17" rx="2"/><path d="M8 8.2h8M8 12h8M8 15.8h5"/></svg>
+    <span>테스트</span>
+  </button>
+  <button class="tabbtn" data-tab="dict" type="button">
+    <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+    <span>사전</span>
+  </button>
+</nav>
+
+<script type="text/gate" src="pitch.js?v=949dc5c1"></script>
+<script type="text/gate" src="mouth.js?v=949dc5c1"></script>
+<script type="text/gate" src="judge.js?v=949dc5c1"></script>
+<script type="text/gate" src="pet.js?v=949dc5c1"></script>
+<script type="text/gate" src="app.js?v=949dc5c1"></script>
+<script>
+/* 암호 문 — 링크를 받은 사람만 (대표님 2026-12-29). 암호는 해시로만 둔다. 한글 자판으로 쳐도(효ㅠㅡ22) 대소문자 상관없이 같은 암호로 본다 */
+(function () {
+  var HASH = "5c1ca24d77c455b87c0b9e361f9e6ae651d5fbae265e88250a6f0e807be140fe", KEY = "gate_ok";
+  var CH = "rRseEfaqQtTdwWczxvg", VW = ["k","o","i","O","j","p","u","P","h","hk","ho","hl","y","n","nj","np","nl","b","m","ml","l"],
+      FN = ["","r","rr","rt","s","sw","sg","e","f","fr","fa","fq","ft","fx","fv","fg","a","q","qt","t","tt","d","w","c","z","x","v","g"],
+      CJ = {"ㄱ":"r","ㄲ":"R","ㄴ":"s","ㄷ":"e","ㄸ":"E","ㄹ":"f","ㅁ":"a","ㅂ":"q","ㅃ":"Q","ㅅ":"t","ㅆ":"T","ㅇ":"d","ㅈ":"w","ㅉ":"W","ㅊ":"c","ㅋ":"z","ㅌ":"x","ㅍ":"v","ㅎ":"g",
+            "ㅏ":"k","ㅐ":"o","ㅑ":"i","ㅒ":"O","ㅓ":"j","ㅔ":"p","ㅕ":"u","ㅖ":"P","ㅗ":"h","ㅛ":"y","ㅜ":"n","ㅠ":"b","ㅡ":"m","ㅣ":"l"};
+  function norm(t) {
+    var o = "";
+    for (var ch of String(t).trim()) {
+      var c = ch.charCodeAt(0);
+      if (c >= 0xAC00 && c <= 0xD7A3) { c -= 0xAC00; o += CH[Math.floor(c / 588)] + VW[Math.floor(c % 588 / 28)] + FN[c % 28]; }
+      else o += CJ[ch] || ch;
+    }
+    return o.toLowerCase();
+  }
+  function sha(t) {
+    return crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)).then(function (b) {
+      return Array.from(new Uint8Array(b)).map(function (x) { return x.toString(16).padStart(2, "0"); }).join("");
+    });
+  }
+  function start() {
+    var list = document.querySelectorAll('script[type="text/gate"]'), i = 0;
+    (function next() {
+      if (i >= list.length) return;
+      var s = document.createElement("script"); s.src = list[i++].getAttribute("src"); s.onload = s.onerror = next; document.body.appendChild(s);
+    })();
+  }
+  function ask() {
+    var d = document.createElement("div");
+    d.style.cssText = "position:fixed;inset:0;z-index:99999;background:#0f1115;display:flex;align-items:center;justify-content:center";
+    d.innerHTML = '<form style="display:flex;gap:8px"><input type="password" autocomplete="off" placeholder="암호" style="font-size:18px;padding:12px 14px;border-radius:12px;border:2px solid #444;background:#1b1e25;color:#fff;width:170px;outline:none"><button style="font-size:18px;padding:12px 18px;border-radius:12px;border:0;background:#3b82f6;color:#fff">확인</button></form>';
+    document.body.appendChild(d);
+    var inp = d.querySelector("input"); inp.focus();
+    d.querySelector("form").onsubmit = function (e) {
+      e.preventDefault();
+      sha(norm(inp.value)).then(function (h) {
+        if (h === HASH) { try { localStorage.setItem(KEY, h); } catch (x) {} d.remove(); start(); }
+        else { inp.style.borderColor = "#ef4444"; inp.value = ""; }
+      });
+    };
+  }
+  var ok = false; try { ok = localStorage.getItem(KEY) === HASH; } catch (x) {}
+  if (ok) start(); else ask();
+})();
+</script>
+</body>
+</html>
