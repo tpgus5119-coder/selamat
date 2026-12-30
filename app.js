@@ -1479,7 +1479,7 @@ function pairPanel(vi, opt) {
         if (drel.s.length) body.append(section('유의어', rel ? '사전, 뜻 구분 없음' : '뜻이 비슷함', drel.s, vi.toLowerCase().trim(), 'rel'));
         if (drel.a.length) body.append(section('반의어', rel ? '사전, 뜻 구분 없음' : '뜻이 반대', drel.a, vi.toLowerCase().trim(), 'rel'));
       }
-      if (gw) body.append(section('성조·모자가 다른 낱말', '', gw, vi.toLowerCase().trim(), 'tone'));   // 여러 음절 낱말 통째로 (bần cùng ↔ bắn cung)
+      if (false && gw) body.append(section('성조·모자가 다른 낱말', '', gw, vi.toLowerCase().trim(), 'tone'));   // 여러 음절 낱말 통째로 (bần cùng ↔ bắn cung)
       if (fams.length > 1) {
         const sel = el('div', 'psel');
         fams.forEach((f, i) => {
@@ -1492,7 +1492,7 @@ function pairPanel(vi, opt) {
       }
       const F = fams[cur];
       if (F) {
-        if (F.af) body.append(section('성조·모자가 다른 단어', '', F.af, F.s, 'tone'));
+        if (false && F.af) body.append(section('성조·모자가 다른 단어', '', F.af, F.s, 'tone'));
         if (F.vf) body.append(section('모음이 비슷한 단어', 'o·u · ô·ơ · a·ă·â · e·ê·i · ai·ay 처럼 모음만 바뀜 — 성조 같은 것 먼저', F.vf, F.s, 'sim'));
         if (F.if_) body.append(section('첫 자음이 비슷한 단어', 't·th·tr · ch·tr · b·v · s·x · d·gi·r · l·n · d·đ 처럼 첫소리만 바뀜 — 성조 같은 것 먼저', F.if_, F.s, 'sim'));
         if (F.ff) body.append(section('받침이 비슷한 단어', 'n·ng·nh · t·c·ch · m·p 처럼 받침만 바뀜 — 성조 같은 것 먼저', F.ff, F.s, 'sim'));
@@ -2978,7 +2978,6 @@ function studyHubEntry() {
   };
   card(HUB_ICO.words, '단어', st.words, studyWordsEntry);       // 내 단어장은 단어 안으로 옮겼다
   card(HUB_ICO.gram, '문법', st.gram, studyGramEntry);
-  card(HUB_ICO.test, '단어 시험', null, () => dailyEntry('study'));
   /* '한자어 맞히기' 카드는 뺐다 — hanQuizEntry 함수는 남겨 둠 */
   /* 학습 탭의 '주간 시험'은 뺐다. 쓰기 연습은 테스트 탭 회차 화면으로 */
   show('sub', '학습', true);
@@ -4621,7 +4620,6 @@ function testHubEntry(sub) {
      틀리면 그 과 문법 카드로 가는 단추는 문장 테스트 안에 그대로 있다 */
   row(ICO.today, '복습', due, () => testReviewEntry(), { today: !!due });
   row(ICO.write, '문장', 0, () => testSents());
-  row(ICO.pick, '단어 시험', 0, () => dailyEntry('test'));   // 22기 매일 단어 시험 — 실제 시험처럼
   show('exam', '테스트', true);
   if (!COURSE) withCourse(() => { if (ACTIVE_TAB === 'test' && CURV === 'exam' && $('#title').textContent === tr('테스트')) testHubEntry(); });
   if (!GYBM) gybmBuild(() => { if (ACTIVE_TAB === 'test' && CURV === 'exam' && $('#title').textContent === tr('테스트')) testHubEntry(); });
@@ -4808,7 +4806,6 @@ function testPickEntry() {
   row('오답 노트', miss.length, () => { S.revSeen = 1; save(); startQuiz(miss.slice(0, 20), null, null, true); }, !miss.length);
   // 갈래 이름만. 어느 갈래든 모든 과를 자유롭게 고른다
   row('교재', 0, () => gybmBuild(() => pickUnits('main')));
-  row('22기 단어 시험 자료', 0, () => gybmBuild(() => pickUnits('c22')));
   show('exam', '선택 복습', true);
 }
 let PICK = null;                                   // 고른 단위 열쇠들 (갈래마다 새로)
@@ -10169,6 +10166,11 @@ function drawRelLinks() {
   });
 }
 function drawCard() {
+  /* 카드만 끝까지 넘겨도(마지막 카드에 닿으면) 그 세트를 끝낸 것으로 적는다 — 확인 문제를 안 풀어도 체크·배운 단어에 오른다 */
+  if (L && L.day && L.day.basic && !L.day.share && !L.day.gram && !L.day.know && !L.news && !L.cult && L.items.length && L.i >= L.items.length - 1) {
+    const bk = L.day.senior ? (S.sdone = S.sdone || {}) : (S.bdone = S.bdone || {});
+    if (!bk[L.day.day]) { bk[L.day.day] = now(); (L.day.also || []).forEach(k => { (S.bdone = S.bdone || {})[k] = now(); }); touchToday(); save(); }
+  }
   spdResetFor('L:' + (L && L.day ? L.day.day : '') + ':' + (L ? L.i : ''));
   resetRec();
   inkClear();                                  // 카드를 넘기면 앞 카드에 쓴 글씨는 바로 지운다
@@ -13402,6 +13404,7 @@ function viKeypad(get, set, onGo, opt) {   // opt.move: ◀ ▶ 커서 단추 (v
 /* 자판으로 — 철자와 부호 위치를 정확히 (복습 안에서) */
 /* 성조·모자 치는 법 — 접힌 한 줄, 누르면 표 (타이핑 테스트) */
 function telexHint() {
+  return el('div');   // 인도네시아어: 성조·모자 없음
   const w = el('div', 'thint');
   const hd = el('button', 'thinthd', tr('성조·모자 치는 법') + ' ▾'); hd.type = 'button';
   const tb = el('div', 'thintb');
@@ -13420,7 +13423,6 @@ function drawTypeQ(body, q) {
   const qm = el('button', 'qmain qtap', q.mode === 'dictation' ? '🔊' : esc(koShow(w.ko))); qm.type = 'button';   // 받아쓰기는 뜻 없이 듣고 친다 (주간 시험 A4)
   qm.onclick = () => { if (!silent || typed) play(w.vi, false); }; body.append(qm);   // 듣기 단추는 뺐다 — 글자를 누르면 소리가 난다
   if (!silent) play(w.vi, false);
-  body.append(telexHint());          // 성조·모자 치는 법 (접힘)
   const out = el('div', 'dictans'); body.append(out);
   const ed = viEdit(out, '');                                    // 커서로 가운데를 고친다
   body.append(viKeypad(ed.get, v => { if (!typed) ed.set(v); }, () => {
@@ -13765,6 +13767,13 @@ function finishQuiz() {
     cloudSave(true);                       // 복습을 마쳤으니 서버에도 남긴다 (버튼 없이 자동)
   }
   const n = Q.ok, t = Q.total - sk;                            // 넘긴 문제는 분모에서 뺀다 — 푼 것만 성적이다
+  /* 세트는 결과가 뜨는 순간 끝난 것으로 적는다 — 전에는 '오늘 완료' 단추를 눌러야만 적혀서, 단추 없이 나가면 40단어를 풀고도 체크·배운 단어·실력 그래프에 안 올랐다 */
+  if (Q.day && !Q.day.dialog && !Q.marked) {
+    Q.marked = 1;
+    (Q.day.senior ? (S.sdone = S.sdone || {}) : Q.day.basic ? (S.bdone = S.bdone || {}) : S.done)[Q.day.day] = now();
+    (Q.day.also || []).forEach(k => { (S.bdone = S.bdone || {})[k] = now(); });
+    addSetSentences(Q.day.words); touchToday(); save(); cloudSave(true);
+  }
   const again = Q.list.length - Q.total;
   const r = el('div', 'result');
   if (n === t && t > 0 && !sk) {   // 다 맞힌 날은 축하가 있어야 한다 (넘긴 게 있으면 '다' 맞힌 게 아니다)
@@ -13802,9 +13811,10 @@ function finishQuiz() {
   b.style.marginTop = '24px';
   b.onclick = () => {
     if (hasDlg) { startDialog(Q.day); return; }
-    if (Q.day) { (Q.day.senior ? (S.sdone = S.sdone || {}) : Q.day.basic ? (S.bdone = S.bdone || {}) : S.done)[Q.day.day] = now();
-                 (Q.day.also || []).forEach(k => { (S.bdone = S.bdone || {})[k] = now(); });   // 합친 단어 시험 한 세트 — 예전 세 세트 열쇠 모두 끝냄
-                 addSetSentences(Q.day.words);           // 그 과 예문 3개를 문장 문제로
+    if (Q.day) { if (!Q.marked) {
+                   (Q.day.senior ? (S.sdone = S.sdone || {}) : Q.day.basic ? (S.bdone = S.bdone || {}) : S.done)[Q.day.day] = now();
+                   (Q.day.also || []).forEach(k => { (S.bdone = S.bdone || {})[k] = now(); });   // 합친 단어 시험 한 세트 — 예전 세 세트 열쇠 모두 끝냄
+                   addSetSentences(Q.day.words); }       // 그 과 예문 3개를 문장 문제로
                  touchToday(); save();
                  r.textContent = ''; r.append(el('div', 'n', tr('세트 완료'))); afterSetBtns(r, Q.day); return; }   // 다음 세트 · 목록으로
     if (backTo) { if (NAV.length && NAV[NAV.length - 1] === backTo) NAV.pop(); backTo(); return; }
