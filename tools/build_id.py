@@ -11,8 +11,9 @@ T = {1: ['Salam|인사', 'Perkenalan Ni Luh|소개', 'Keluargaku|우리 가족',
 N = lambda s: U.normalize('NFC', s).strip()
 seen = set(); units = {}
 for v in (1, 2, 3, 4):
-    for part in 'ab':
-        for l in (R / f'data/_src/words_v{v}{part}.tsv').read_text(encoding='utf-8').splitlines():
+    for fn in (f'words_v{v}a', f'words_v{v}b', f'fill_v{v}'):
+        if not (R / f'data/_src/{fn}.tsv').exists(): continue
+        for l in (R / f'data/_src/{fn}.tsv').read_text(encoding='utf-8').splitlines():
             c = l.split('\t')
             if len(c) < 7 or not c[0].strip().isdigit(): continue
             u, w, pos, ko, kr, ex, exko = int(c[0]), N(c[1]).lower().strip(' .,;!?'), c[2], c[3].strip(), c[4].strip(), N(c[5]), c[6].strip()
