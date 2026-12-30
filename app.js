@@ -976,7 +976,7 @@ function prefetchSnd(texts) {
 }
 addEventListener('pointerdown', function ttsWarm() {
   removeEventListener('pointerdown', ttsWarm, true);
-  try { if ('speechSynthesis' in window) { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; u.lang = 'vi-VN'; speechSynthesis.speak(u); } } catch (e) { }
+  try { if ('speechSynthesis' in window) { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; u.lang = 'id-ID'; speechSynthesis.speak(u); } } catch (e) { }
 }, true);
 function playMine() {
   if (!REC.url) return;
@@ -1618,7 +1618,7 @@ function startLocalASR() {
     REC.localFinish = finish;
     try {
       const r = new SRClass();
-      r.lang = learnKo() ? 'ko-KR' : 'vi-VN';
+      r.lang = learnKo() ? 'ko-KR' : 'id-ID';
       r.continuous = false; r.interimResults = false; r.maxAlternatives = 5;
       r.onresult = e => {
         const res = e.results[e.results.length - 1];
@@ -2985,6 +2985,7 @@ function studyHubEntry() {
     b.append(c);
   };
   card(HUB_ICO.words, '단어', st.words, studyWordsEntry);       // 내 단어장은 단어 안으로 옮겼다 (대표님 지시 2026-09-30)
+  card(HUB_ICO.gram, '문법', st.gram, studyGramEntry);
   card(HUB_ICO.test, '단어 시험', null, () => dailyEntry('study'));
   /* '한자어 맞히기' 카드는 뺐다 (대표님 2026-10-02 "학습 탭에 한자어 맞히기가 왜 있냐") — hanQuizEntry 함수는 남겨 둠 */
   /* 학습 탭의 '주간 시험'은 뺐다 (대표님 2026-10-01: 주간 시험은 범위 낱말+문법의 종합이라 단어·문법에서 이미 배운다). 쓰기 연습은 테스트 탭 회차 화면으로 */
@@ -3096,25 +3097,6 @@ function studyWordsEntry(scroll) {
   if (!TLINK) tlinkLoad(() => { if (still()) studyWordsEntry(true); });
   if (!TBCH) tbchLoad().then(() => { if (still() && TBCH) studyWordsEntry(true); });
   const rows = [];
-  // ① 일상
-  const days = ALL.filter(d => typeof d.day === 'number' && !d.track).sort((x, y) => (x.n || 0) - (y.n || 0));
-  rows.push({ key: 'days', title: '일상', sub: days.length + tr('일차') + ' · ' + days.reduce((a, d) => a + (d.words || []).length, 0) + tr('단어'),
-    done: days.filter(d => S.done[d.day]).length, all: days.length,
-    nodes: days.map((d, i) => ({ key: d.day, title: d.theme, rel: '', num: i + 1,   // '교재 1권 1과' 작은 줄은 뺐다 (대표님 2026-10-02)
-                                 done: !!S.done[d.day],
-                                 fn: () => { SBOX = 'srs'; dive(back); startLearn(d); } })) });
-  // ② 직무 — 갈래별 레슨 전부를 한 길로 (갈래 이름 · 레슨 이름)
-  const jv = COURSE ? jobVol(0) : null;
-  if (jv) {
-    const nodes = []; let n = 0;
-    jv.tracks.forEach((t, ti) => t.chapters.forEach((c, ci) => c.lessons.forEach((l, li) => {
-      const k = 'J0.' + ti + '.' + ci + '.' + li;
-      nodes.push({ key: k, title: t.track + ' · ' + lsName(l, li), sub: l.words.length + tr('단어'), num: ++n, done: !!S.done[k],
-                   fn: () => { SBOX = 'srs'; JOBI = 0; dive(back); startLearn({ day: k, theme: t.track + ' · ' + lsName(l, li), words: l.words, course: 1 }); } });
-    })));
-    rows.push({ key: 'job', title: '직무', sub: jv.tracks.length + tr('갈래') + ' · ' + jv.tracks.reduce((a, t) => a + (t.words || 0), 0) + tr('단어'),
-      done: nodes.filter(x => x.done).length, all: nodes.length, nodes });
-  } else rows.push({ key: 'job', title: '직무', sub: '8갈래', done: 0, all: 0, nodes: null });
   // ③④⑤ 교재 · 단어시험 · 수업 단어
   /* 22기 단어 시험 자료는 테스트 → 매일 단어 시험으로 옮겼다 (대표님 결정 2026-09-30: 같은 자료로 들어가는 문이 둘이면 헷갈린다). 복습 창고(bsrs)·지난 진도는 그대로 */
   [['main', '교재']].forEach(([key, title]) => {   // '선배 단어 시험 자료' 칸은 지웠다 (대표님 2026-10-03 "선배 단어 완전 삭제") — 일상·직무에 섞여 들어간 낱말은 그대로
@@ -3300,7 +3282,7 @@ function drawWxNow() {
     const q = WXCITY[c];
     WXNOW.city = c; WXNOW.at = Date.now();
     fetch(`https://api.open-meteo.com/v1/forecast?latitude=${q.lat}&longitude=${q.lon}` +
-          '&current=temperature_2m,weather_code&timezone=Asia%2FHo_Chi_Minh')
+          '&current=temperature_2m,weather_code&timezone=Asia%2FJakarta')
       .then(r => r.json()).then(j => {
         WXNOW.t = j.current?.temperature_2m;
         WXNOW.code = j.current?.weather_code;
@@ -4568,11 +4550,10 @@ const MENUS_VI = {          // 한국인이 인도네시아어를 배운다 (지
      단어·문장을 가르지 않는다 — 문장은 단어 밑의 예문으로 이미 붙어 있다. */
   rev:   { name: '복습', items: () => [['복습', () => reviewMenu('all')],
                                       ['자유 복습', freePickEntry],
-                                      ['기사 복습', newsReviewEntry]] },
+                                     ] },
   book:  { name: '단어장', items: () => [['내 단어장', wordbookEntry],
                                         ['사전', dictEntry]] },
-  cult:  { name: '문화', items: () => [['베트남 바로알기', knowEntry],
-                                      ['오늘의 기사', showNewsLearn]] },
+  cult:  { name: '문화', items: () => [] },
 };
 
 /* 시험 탭 입구 — 학습 탭과 같은 갈래(회화·GYBM)로 보낸다 (대표님 지시,
@@ -4630,11 +4611,8 @@ function testHubEntry(sub) {
      (2026-10-02 대표님 "문장이란 단어와 문법의 조합") 문법 테스트는 문장 테스트로 합쳤다 — 재료(끝낸 문법 과 예문)와 '문법 고르기' 문제,
      틀리면 그 과 문법 카드로 가는 단추는 문장 테스트 안에 그대로 있다 */
   row(ICO.today, '복습', due, () => testReviewEntry(), { today: !!due });
-  row(ICO.tone, '성조·모자', 0, startToneTest);      // 성조·모음 모자를 귀로 가리기 — 여남 목소리·틀리면 비교 듣기·단계 (2026-09-28, 모자 2026-09-29)
   row(ICO.write, '문장', 0, () => testSents());
-  row(ICO.ear, '듣기', 0, testListen);       // 듣기만 따로 — 시험지 듣기 문항(모의고사 3~6) + 문장 듣고 뜻·조각 (대표님 2026-12-28 "듣기 테스트 다 만들어줘")       // 배운 단어 예문 + 끝낸 문법 과 예문 (2026-10-02 문법 테스트를 합침)
   row(ICO.pick, '단어 시험', 0, () => dailyEntry('test'));   // 22기 매일 단어 시험 — 실제 시험처럼 (2026-09-30)
-  row(ICO.pick, '주간 시험', 0, weeklyEntry);   // 회차별(범위별) 모의시험 — 실제 반 시험 짜임 (2026-09-28)
   show('exam', '테스트', true);
   if (!COURSE) withCourse(() => { if (ACTIVE_TAB === 'test' && CURV === 'exam' && $('#title').textContent === tr('테스트')) testHubEntry(); });
   if (!GYBM) gybmBuild(() => { if (ACTIVE_TAB === 'test' && CURV === 'exam' && $('#title').textContent === tr('테스트')) testHubEntry(); });
@@ -4823,8 +4801,6 @@ function testPickEntry() {
   const miss = missWords('word');
   row('오답 노트', miss.length, () => { S.revSeen = 1; save(); startQuiz(miss.slice(0, 20), null, null, true); }, !miss.length);
   // 갈래 이름만 (대표님 지시 2026-09-27 저녁: '일차 고르기·레슨 고르기' 같은 꼬리 글 없이). 어느 갈래든 모든 과를 자유롭게 고른다
-  row('일상', 0, () => pickUnits('days'));
-  row('직무', 0, () => withCourse(() => pickUnits('job')));
   row('교재', 0, () => gybmBuild(() => pickUnits('main')));
   row('22기 단어 시험 자료', 0, () => gybmBuild(() => pickUnits('c22')));
   show('exam', '선택 복습', true);
@@ -7189,7 +7165,7 @@ function homeWordbook() {
 }
 function homeNews() {
   const box = el('div', 'hskill');
-  const hd = el('button', 'hsttl go'); hd.type = 'button'; hd.append(el('span', null, tr('베트남 기사')), el('span', 'parrow', '›'));
+  const hd = el('button', 'hsttl go'); hd.type = 'button'; hd.append(el('span', null, tr('기사')), el('span', 'parrow', '›'));
   hd.onclick = () => { dive(renderHome); newsDatesEntry(); };
   box.append(hd);
   return box;
@@ -7209,7 +7185,7 @@ async function newsDatesEntry() {
   const dates = Object.keys(by).sort().reverse().slice(0, 12);
   const has = await Promise.all(dates.map(async ts => (await Promise.all(by[ts].map((d, i) => cardNo(d, i, by[ts]) ? cardOk(`img/card/${ts}-${cardNo(d, i, by[ts])}-1.webp`) : false))).filter(Boolean).length));
   const pick = dates.map((ts, i) => [ts, has[i]]).filter(x => x[1] > 0).slice(0, 5);
-  if ($('#title').textContent !== tr('베트남 기사')) return;          // 그새 다른 화면으로 갔으면 그대로 둔다
+  if ($('#title').textContent !== tr('기사')) return;          // 그새 다른 화면으로 갔으면 그대로 둔다
   b.textContent = '';
   if (!pick.length) { b.append(el('p', 'note', tr('카드뉴스가 아직 없습니다'))); return; }
   const WD = ['일', '월', '화', '수', '목', '금', '토'];
@@ -7605,7 +7581,7 @@ function renderHome() {
   const plan = $('#plan');
   plan.textContent = '';
   // '복습 시작' 단추(homeActions)는 뺐다 (대표님 2026-10-01 "홈에 복습시작 그 버튼은 없애자") — 복습은 테스트 탭
-  plan.append(homeGreet(), petCard(), homeProgress(), homeSkills(), homeWordbook(), homeNews(), homeSettings());   // 내 단어장은 기사 위 (대표님 2026-10-08)
+  plan.append(homeGreet(), petCard(), homeProgress(), homeSkills(), homeWordbook(), homeSettings());   // 내 단어장은 기사 위 (대표님 2026-10-08)
   show('home', '슬라맛', false);
 }
 
@@ -9214,7 +9190,7 @@ async function photoSearch(file, inp, redraw, host) {
   const pan = el('div', 'photopan');
   const top = el('div', 'photohd');
   /* 인도네시아어 글자만 읽는다 (대표님 2026-09-30 "한국어 글자도 읽어야 하나?") — 영어·로마자는 인도네시아어 자료로도 읽히고(같은 알파벳), 한국어는 따로 1.6MB 자료가 필요한데 쓸 일이 없다 */
-  const lang = () => 'vie';
+  const lang = () => 'ind';
   const cl = el('button', 'ghost sm', tr('닫기')); cl.type = 'button'; cl.onclick = () => pan.remove();
   top.append(cl); pan.append(top);
   const wrap = el('div', 'photowrap'); const im = new Image(); im.className = 'photoimg'; im.alt = ''; im.src = URL.createObjectURL(file); wrap.append(im); pan.append(wrap);
@@ -9273,7 +9249,7 @@ function dictEntry(q0) {
   /* 입력칸 + 지우기(×), 줄마다 오른쪽에 스피커. 돋보기는 뺐다 (대표님 지시 2026-09-27: '찾을 말' 글자와 겹친다) */
   const box = el('div', 'dictsearch');
   const inp = el('input', 'keyin dictin');
-  inp.type = 'search'; inp.placeholder = tr('찾을 말 (성조는 안 찍어도 됩니다)');   // 아래 성조·모자 단추로 찍을 수도 있다 (2026-10-05)
+  inp.type = 'search'; inp.placeholder = tr('찾을 말');   // 아래 성조·모자 단추로 찍을 수도 있다 (2026-10-05)
   if (typeof q0 === 'string' && q0) inp.value = q0;   // 내 정보 → 사전 에서는 click 이벤트가 넘어온다
   const clr = el('button', 'dsclear', '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></svg>');
   clr.type = 'button'; clr.title = tr('지우기');
@@ -9283,7 +9259,7 @@ function dictEntry(q0) {
      말할 언어는 작은 단추(VI/한)로 고르고 기기에 기억한다. 들은 글자를 입력칸에 넣고 바로 찾는다 */
   if (SRClass) {
     /* 인도네시아어만 듣는다 (대표님 2026-09-30 "말할 언어 버튼이 있어야 하니?") — 폰 음성 인식은 한 번에 한 언어로만 듣고 스스로 가리지 못한다. 찾을 말은 인도네시아어라 고정 */
-    const lang = () => 'vi-VN';
+    const lang = () => 'id-ID';
     const mic = el('button', 'dsmic', '<svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>');
     mic.type = 'button'; mic.title = tr('말로 찾기');
     let sr = null;
@@ -9461,14 +9437,14 @@ function dictEntry(q0) {
          (잠깐 '똑같은 인도네시아어 낱말이 없으면 영어 뜻'으로 바꿨다가 되돌림) */
       if (DTABQ !== qk) { DTABQ = qk; DTAB = (vi.length || parts.length || viS.length) ? 'vi' : en.length ? 'en' : 'vi'; }
       const tabs = el('div', 'dtabs');
-      [['vi', tr('베트남 단어'), vi.length], ['en', tr('영어 뜻'), en.length]].forEach(([k, nm, n]) => {
+      [['vi', tr('낱말'), vi.length], ['en', tr('영어 뜻'), en.length]].forEach(([k, nm, n]) => {
         const t = el('button', 'dtab' + (DTAB === k ? ' on' : ''), esc(nm) + ' <small>' + n + '</small>'); t.type = 'button';
         t.onclick = () => { DTAB = k; draw(); };
         tabs.append(t);
       });
       out.append(tabs);
       if (DTAB === 'en') secs.push([tr('영어 뜻'), en], [tr('문장'), enS]);
-      else secs.push([tr('베트남 단어'), [...parts, ...vi.filter(x => !parts.includes(x))]], [tr('문장'), viS]);   // '낱말별'·'인도네시아어 낱말' 두 칸을 하나로, 이름은 단추와 같게 (대표님 2026-10-27 "최대한 통일하라고 했잖아")
+      else secs.push([tr('낱말'), [...parts, ...vi.filter(x => !parts.includes(x))]], [tr('문장'), viS]);   // '낱말별'·'인도네시아어 낱말' 두 칸을 하나로, 이름은 단추와 같게 (대표님 2026-10-27 "최대한 통일하라고 했잖아")
     }
     const live = secs.filter(s2 => s2[1].length);
     if (!live.length) { out.append(el('p', 'note', tr('찾는 말이 없습니다'))); return; }
@@ -9487,7 +9463,7 @@ function dictEntry(q0) {
   };
   let tm = null;
   inp.oninput = () => { clearTimeout(tm); tm = setTimeout(draw, 120); };
-  b.append(lede, box, viKeys(inp, draw), out);
+  b.append(lede, box, out);   // 성조·모자 단추 없음 (인도네시아어)
   show('sub', '사전', true);
   dictReady().then(() => {
     if ($('#sub').hidden) return;
@@ -9644,7 +9620,7 @@ function gybmSearch() {
   GYBM.forEach(src => src.lessons.forEach(l => l.words.forEach(w => words.push(w))));
   b.append(el('p', 'lede', tr('GYBM 단어 N개').replace('N', words.length.toLocaleString('ko-KR'))));
   const inp = el('input', 'keyin dictin');
-  inp.type = 'search'; inp.placeholder = tr('찾을 말 (성조는 안 찍어도 됩니다)');   // 아래 성조·모자 단추로 찍을 수도 있다 (2026-10-05)
+  inp.type = 'search'; inp.placeholder = tr('찾을 말');   // 아래 성조·모자 단추로 찍을 수도 있다 (2026-10-05)
   const out = el('div', 'dictout');
   const draw = () => {
     const q = inp.value.trim();
@@ -12554,9 +12530,6 @@ function dailyEntry(mode) {
   if (!DAILY22) { b.append(el('p', 'lede', tr('불러오는 중…'))); dailyLoad(() => { if ($('#title').textContent === tr('단어 시험')) dailyEntry(mode); }); return; }
   if (!S.dclsA) { S.dclsA = 1; S.dcls = 'A'; save(); }   // 기본은 A반 (대표님 2026-10-09 "B반 디폴트로 하지 마") — 전에 B로 남은 것도 한 번 A로
   const cls = S.dcls || 'A';
-  const pick = el('div', 'rolepick');
-  ['A', 'B'].forEach(c => { const bb = el('button', 'ghost sm' + (cls === c ? ' pick' : ''), (cls === c ? '✓ ' : '') + c + tr('반')); bb.onclick = () => { S.dcls = c; save(); dailyEntry(mode); }; pick.append(bb); });
-  b.append(pick);
   DAILY22.filter(t => t.cls === cls).slice().reverse().forEach(t => {        // 최신 날짜가 위
     const rec = (S.daily || {})[t.key], tot = t.words.length + t.sents.length;
     const rs = study ? null : resumeGet('daily:' + t.key);   // 보던 시험은 목록에서 바로 보이게 — 모의고사 목록과 같은 '이어서 n/N' (대표님 2026-10-09)
@@ -15235,7 +15208,7 @@ function speakVi(t, retry, spd, who) {
   /* 기기 목소리(녹음이 없을 때 대신 쓰는 것)도 설정의 재생속도(기본 0.8배)를 그대로 따른다
      (대표님 지시, 2026-09-09: "속도도 0.8배속 모두 다 적용했니?") — 예전엔 여기만
      따로 .85 로 못 박혀 있어서 설정을 바꿔도 기기 목소리는 안 느려졌었다. */
-  u.lang = 'vi-VN'; u.rate = spd ? spd : rate();
+  u.lang = 'id-ID'; u.rate = spd ? spd : rate();
   let started = false;
   u.onstart = () => { started = true; };
   speechSynthesis.cancel(); speechSynthesis.speak(u);
@@ -15459,8 +15432,8 @@ const WXCLIMATE = {   // 월별 평균 기온(도) / 강수량(mm) — 기상 �
   n: [[17,18],[18,26],[20,44],[24,90],[28,189],[30,240],[30,288],[29,318],[28,265],[26,131],[22,43],[18,23]],
   s: [[26,14],[27,4],[28,10],[30,50],[29,218],[28,312],[28,294],[28,270],[27,327],[27,267],[27,117],[26,48]],
 };
-const WXCITY = { n: { name: '하노이 (북부)', lat: 21.03, lon: 105.85 },
-                 s: { name: '호찌민 (남부)', lat: 10.82, lon: 106.63 } };
+const WXCITY = { n: { name: '자카르타', lat: -6.2, lon: 106.82 },
+                 s: { name: '자카르타', lat: -6.2, lon: 106.82 } };
 function showWx(city) {
   const c = (city === 'n' || city === 's') ? city : 'n';
   show('wx', '날씨', true);

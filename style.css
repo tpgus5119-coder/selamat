@@ -3260,3 +3260,5 @@ body.inking #quiz .qcount{position:relative; z-index:47}
 .gdrow > div > p + p{margin-top:6px}
 .gdrow .gdc + .gdc{margin-top:8px}
 .gdrow .gdc .gdw{display:inline-block; margin-bottom:2px}
+#voice{display:none!important}
+#goBug{display:none!important}

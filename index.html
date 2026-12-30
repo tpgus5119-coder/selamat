@@ -11,7 +11,16 @@
 <meta name="apple-mobile-web-app-title" content="슬라맛">
 <meta name="mobile-web-app-capable" content="yes">
 <title>슬라맛 — 인도네시아어</title>
-<link rel="stylesheet" href="style.css?v=949dc5c1">
+<link rel="stylesheet" href="style.css?v=224951f0">
+<script>
+/* 짜오짜오(/chaochao/)와 같은 주소(tpgus5119-coder.github.io)를 쓰므로 저장소를 'id.' 접두로 갈라 진도·설정이 섞이지 않게 한다 (2026-12-30) */
+(function(){var L=window.localStorage,P='id.',K=function(k){return k==='gate_ok'?k:P+k};
+var W={getItem:function(k){return L.getItem(K(k))},setItem:function(k,v){L.setItem(K(k),v)},removeItem:function(k){L.removeItem(K(k))},
+clear:function(){Object.keys(L).filter(function(k){return k.indexOf(P)===0}).forEach(function(k){L.removeItem(k)})},
+key:function(i){var a=Object.keys(L).filter(function(k){return k.indexOf(P)===0});return a[i]==null?null:a[i].slice(P.length)},
+get length(){return Object.keys(L).filter(function(k){return k.indexOf(P)===0}).length}};
+Object.defineProperty(window,'localStorage',{value:W,configurable:true});})();
+</script>
 </head>
 <body>
 
@@ -154,11 +163,11 @@
   </button>
 </nav>
 
-<script type="text/gate" src="pitch.js?v=949dc5c1"></script>
-<script type="text/gate" src="mouth.js?v=949dc5c1"></script>
-<script type="text/gate" src="judge.js?v=949dc5c1"></script>
-<script type="text/gate" src="pet.js?v=949dc5c1"></script>
-<script type="text/gate" src="app.js?v=949dc5c1"></script>
+<script type="text/gate" src="pitch.js?v=224951f0"></script>
+<script type="text/gate" src="mouth.js?v=224951f0"></script>
+<script type="text/gate" src="judge.js?v=224951f0"></script>
+<script type="text/gate" src="pet.js?v=224951f0"></script>
+<script type="text/gate" src="app.js?v=224951f0"></script>
 <script>
 /* 암호 문 — 링크를 받은 사람만 (대표님 2026-12-29). 암호는 해시로만 둔다. 한글 자판으로 쳐도(효ㅠㅡ22) 대소문자 상관없이 같은 암호로 본다 */
 (function () {

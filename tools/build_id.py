@@ -38,3 +38,17 @@ print('레슨', len(lessons), '낱말', sum(len(l['words']) for l in lessons), '
 # days.json 은 비워 둔다 — 낱말은 '교재'(gybm.json main) 한 곳에만 둔다(중복 금지)
 (R / 'data/days.json').write_text(json.dumps({'meta': {}, 'prep': [], 'tonedrill': [], 'voweldrill': [], 'ruledrill': [], 'days': [], 'eardrill': {}}), encoding='utf-8')
 (R / 'data/textbook_ch.json').write_text(json.dumps({'note': '', 'ch': CH, 'rounds': []}, ensure_ascii=False), encoding='utf-8')
+
+# 단어 시험(반 구분 없음) — Unit 하나가 시험 한 벌: 낱말 40개 + 예문 10개 (daily22.json 꼴)
+tests = []
+byu = {}
+for l in lessons: byu.setdefault(l['title'].split(' · ')[0], []).extend(l['words'])
+for key, (v, u) in zip(byu, sorted(units)):
+    ws = [w for w in byu[key]]
+    pick = ws[::max(1, len(ws) // 40)][:40]
+    sents = [w for w in ws if w.get('ex')][::max(1, len(ws) // 10)][:10]
+    tests.append({'key': f'u{v}_{u}', 'cls': 'A', 'date': f'BIPA {v} · {key}', 'label': f'BIPA {v} {key} 단어 시험',
+      'words': [{'vi': w['vi'], 'ko': w['ko'], 'kr_read': w['kr_read'], 'ex': {**w['ex'], 'kr': ''} if w.get('ex') else None, 'dir': 'to_ko'} for w in pick],
+      'sents': [{'no': i + 1, 'dir': 'to_ko', 'vi': w['ex']['vi'], 'ko': w['ex']['ko'], 'alt': [], 'kr': '', 'gram': [], 'src': 'claude_new'} for i, w in enumerate(sents)]})
+(R / 'data/daily22.json').write_text(json.dumps({'note': '', 'tests': tests}, ensure_ascii=False), encoding='utf-8')
+print('시험', len(tests))
